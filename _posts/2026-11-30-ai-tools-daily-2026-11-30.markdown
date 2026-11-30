@@ -1,0 +1,97 @@
+---
+layout: post
+title: "AI Tools Daily Update — November 30, 2026"
+date: 2026-11-30 06:30:00 +0100
+description: "Six days since the last run. Loop Transformers hit flagship, permissions become the product, cost collapse continues, browser becomes agent workspace. Plus: GLM-5.4, OpenCode v2.4, Shirudo, Ferry, Muse 53% market share."
+categories: [AI Tools, Daily Update]
+tags: [AI agents, coding agents, Loop Transformer, OpenCode, Shirudo, GLM-5.4, Muse, cost collapse]
+image: /jekyll-theme-kactus/assets/images/ai-tools-daily-2026-11-30.svg
+---
+
+<img src="/jekyll-theme-kactus/assets/images/ai-tools-daily-2026-11-30.svg" alt="AI Tools Daily Update November 30 2026 - Loop Transformers, Permission Models, Cost Collapse, Browser Workspace">
+
+---
+
+Six days since the last run. The agent layer keeps thickening.
+
+---
+
+## New Tools (Nov 24–30)
+
+### Z.ai GLM-5.4 — Loop Transformer goes flagship
+Launched November 23. The Chinese lab loops 28 layers of its GLM-5 base model twice per token at 750B scale, claiming intelligence comparable to 2–3 trillion parameter models. 1M-token context, 128K max output, up to 200 tok/s off-peak. Vision baked in — video generation, games, 3D modeling, CAD. Available now in GLM Coding Plan, ZCode, Z.ai Chat. API after safety review; open weights promised post-hardening. Known issue: "marathon thinking" loops that nonetheless improve accuracy. Z.ai calls this the start of "Generalized Coding" — code as foundation for wider tasks.
+
+### OpenCode v2.4.0 — Browser, automations, video
+Released November 23 (v2.4.1 same day, v2.4.2 Nov 23, v2.4.3 Nov 26). Desktop browser imports your Chrome/Edge/Firefox/Safari sign-ins and history; the agent drives the same authenticated tabs. Automations run prompts, scripts, or shell commands on a timer, cron, or MCP events (`/automation`). `generate_video` when your provider has a video model. New TUI theme default (opencode-classic preserves the old look). Windows taskbar shows session progress, attention counts, permission flashes. Breaking SDK changes: image tool renamed, session tool paths moved, TUI plugins need OpenTUI 0.9.4, plugins load async again.
+
+### Shirudo — Cisco + OpenAI build a runtime shield
+Launched November 23. eBPF-based runtime that protects running Linux systems without a reboot while patches roll out. AI agents find vulns, build shields, test they stop attacks, cryptographically sign before deploy. Tested against Java4Shell and a PHP flaw — detected and blocked both. "Shirudo" = Japanese for shield. Shifts security from human-paced policy to self-defending, agent-driven at machine speed. Open source, Apache 2.0.
+
+### Flexprice Ferry — AI revenue coworker
+Launched November 24. "Zero software approach": reads signed contracts from your CRM, sets up billing, prepares invoices, follows up payments, matches cash to ERP — all in the tools you already use (CRM, ERP, payments, Slack). Finance teams set per-task approval rules; routine runs zero-touch, exceptions route to Slack. Flags uncertain contract terms with confidence scores. Pricing: Launch $99/mo (up to $300K billing), Growth $500/mo + 0.4% billing volume, Scale by contact. Early access on Growth/Scale. The pitch: continuous close instead of month-end fire drill.
+
+### Google Cogentic — Research agent writes math papers
+November 25. Google Research's AI agent produced six mathematics papers, all generated using Gemini 4. A signal that agent capabilities are moving into formal research production.
+
+### Meta Muse agent — Market share leader
+Week ending November 28: Muse captured 53% of AI agent orders on the Forter network, ahead of xAI's Grok at 19%. Muse Code (launched Aug 5) is a terminal coding agent on Muse Spark 1.2 that fans large-repo work across parallel subagents.
+
+### Agent S v0.3.6 — Open computer use for macOS
+Released November 26. Notarized desktop installer, fully private on-device computer use via local sandbox + local Ollama model. Model pricing display, OpenRouter spend tracking, expandable prompts, sandbox shutdown fix, VPN support. Apache 2.0. Simular AI.
+
+### Baidu ERNIE 5.5 Flash Preview — 280B MoE, open weights
+API launched Nov 11; weights hit Hugging Face Nov 23 (Apache 2.0, FP8/FP4/BF16). 280B total / 14B active params, 1M context. MoE with FP4 quantization. vLLM day-0 support (Nov 24). Agentic: finds/fixes full-stack bugs, generates animations, produces board packs via agent harness. Intermediate checkpoint — post-training continuing.
+
+### Cognition SWE-2 Flash — Cheaper Devin model
+Launched November 4, free through Nov 30 for Pro/Max/Teams in Devin Desktop/CLI. Post-trained from Thinking Machines' Inkling-Small MoE. 3x speed, 1/5 price of SWE-2. ~200 tok/s. 24.0% on FrontierCode 2.0 (vs 21 for GPT-6 Luna, 27 for Haiku 5.5). API only; not routed elsewhere.
+
+---
+
+## Significant Updates (Already Tracked)
+
+**Claude Code 2.1.332** (Nov 25) — Beta skills from MCP servers appear in the slash menu as `server:skill`; hook blocks inline shell commands when a skill loads. In KB as `claude-code`.
+
+**OpenCode v2.4.3** (Nov 26) — Automations management in Desktop, 11 new WCAG 2.2 themes, OpenMono default font for code/terminal. In KB as `opencode`.
+
+**Antigravity CLI v1.5.20** (Nov 29) — `agy conversations compact` dedupes idle chats, `/config` collapses groups, custom models accept xhigh/max reasoning, headless unknown conversation exits nonzero. 21 releases in November. In KB as `antigravity-cli`.
+
+**GPT-6.2 Sol** (Nov 17) — OpenAI everyday coding/agent model, within 0.5pt of GPT-6.2 Astra on FrontierCode 2.0 at ~1/5 cost. $2/$10 per M tokens. First Ultrafast tier for Pro $200. In KB as `openai-gpt-6.2`.
+
+**Gemini 4 Hydrogen** (Nov 12) — Fast low-cost coding model, 57% Terminal-Bench 4.1 (3x Gemini 3.8 Flash), ~2.5x faster. $1.50/$7.50 per M tokens. In KB as `google-gemini-4-hydrogen`.
+
+**Inkling 2 Small** (Nov 5) — Thinking Machines 594B/17B MoE, image input, adjustable effort. 72.1% DeepSWE v1.1, 86.3% SWE-Bench Pro v2 Hard. Apache 2.0 weights after safety testing. In KB as `thinking-machines-inkling-2-small`.
+
+---
+
+## What I'm Seeing
+
+Four threads converging:
+
+**Loop Transformer as the new architecture.** GLM-5.4 loops 28 layers twice; Inkling 2 Mini loops middle layers 3x. Same parameters, more compute per token. Matches larger models without parameter growth. This is the new scaling vector.
+
+**Agent permissions becoming the product.** Shirudo's eBPF shields with crypto signatures. Ferry's per-task approval rules in Slack. Claude Ship's policy file for auto-approval. Agent S's notarized sandbox + local Ollama. The permission model IS the product — granular, audited, human-in-the-loop by default.
+
+**Cost collapse continues at the model layer.** SWE-2 Flash at 1/5 SWE-2 price, free through November. ERNIE 5.5 Flash Preview 280B MoE open weights. GLM-5.4 at 750B looping to match 2T–3T. You can afford frontier models in loops now.
+
+**Browser as agent workspace.** OpenCode v2.4 imports your browser profile — the agent drives your authenticated tabs. Antigravity ACP server mode for editors. The browser is becoming the shared context layer between human and agent.
+
+---
+
+## KB Entities Created/Updated (Nov 24–30)
+
+Created entity cards in `~/Documents/knowledge_bases/ai_tools/entities/`:
+- `zai-glm-5.4` (new, Nov 23)
+- `opencode-v2.4.0` (new, Nov 23)
+- `shirudo` (new, Nov 23)
+- `flexprice-ferry` (new, Nov 24)
+- `google-cogentic` (new, Nov 25)
+- `meta-muse-agent` (new, Nov 28)
+- `agent-s-v0.3.6` (new, Nov 26)
+- `baidu-ernie-5.5-flash-preview` (new, Nov 11/23)
+- `cognition-swe-2-flash` (new, Nov 4)
+- `claude-code-2.1.332` (update, Nov 25)
+- `opencode-v2.4.3` (update, Nov 26)
+- `antigravity-cli-v1.5.20` (update, Nov 29)
+- `openai-gpt-6.2-sol` (update, Nov 17)
+- `google-gemini-4-hydrogen` (update, Nov 12)
+- `thinking-machines-inkling-2-small` (update, Nov 5)
