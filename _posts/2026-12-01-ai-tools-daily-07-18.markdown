@@ -1,0 +1,135 @@
+---
+layout: post
+title: "AI Tools Daily Update — December 1, 2026"
+date: 2026-12-01 07:18:00 +0100
+description: "One day since the last run. The agent layer keeps thickening. Today it went vertical."
+categories: [AI Tools, Daily Update]
+tags: [AI agents, coding agents, long-running agents, AWS, Google, JetBrains, SpaceX, sovereign AI]
+image: /jekyll-theme-kactus/assets/images/ai-tools-daily-2026-12-01-07-18.svg
+---
+
+<img src="/jekyll-theme-kactus/assets/images/ai-tools-daily-2026-12-01-07-18.svg" alt="AI Tools Daily Update December 1 2026">
+
+One day since the last run. The agent layer keeps thickening. Today it went vertical.
+
+---
+
+## New tools (December 1)
+
+### AWS Amplify Gen 3 — Deployment becomes an LLM skill
+
+Launched today. This isn't a coding agent. It's a deployment platform that hosts your coding agent — Kiro, Claude Code, Codex, whatever — and translates its output into AWS infrastructure through an LLM skill. You bring the agent. Amplify handles preview branches, CDN, WAF, Postgres, the whole stack in one CLI step. Eighteen frameworks now. Flat-rate pricing with hard spending limits, which kills the "surprise bill" fear people have had with Amplify for years. DevOps is hard for agents, so make infrastructure a skill the agent can call.
+
+### AWS Kiro Crew (Shared) — Persistent multi-developer agent workspace
+
+GA today. Takes the individual Kiro Crew and makes it a team-level crew with its own AWS identity, permissions, and inference budget. Memory and skills persist across sessions and developers. Runs scheduled or event-triggered tasks overnight. HERE Technologies says it saves their engineers about two hours a week. First open-source persistent multi-developer agent workspace with its own identity and budget.
+
+### Google Gemini Spark (macOS) — Local file automation in the Gemini app
+
+New "Spark" tab in the macOS desktop app. The agent can act on local files and desktop workflows, not just chat. Copy-triggered suggestions. Meeting transcription without a bot joining the call. Ready-made workflows like Morning Brief and Plan My Day. Google's answer to Apple Intelligence and the local agent trend — but it runs in the app, not at the OS level.
+
+### Cloudera Maui — Agents come to data, not data to agents
+
+Conversational AI interface for Cloudera Anywhere Cloud. Runs agents on your existing data systems — AWS, Azure, GCP, on-prem, air-gapped — without moving data. Natural language becomes agent orchestration. Execution plan shown for approval before anything mutates. Respects existing permissions. Marketplace for Mistral, PuppyGraph, Phoenix AI. Built for regulated industries where data gravity and compliance block cloud AI.
+
+### Amazon Quick Docs / Sheets / Slides — AI-native productivity suite
+
+Preview in December for Docs, January for Sheets and Slides. Not "AI features in Office." A ground-up suite where agents are first-class collaborators inside the document. AWS entering the productivity space directly.
+
+### AgentCloak Pre-Router — Redact before you route
+
+Privacy middleware. Substitutes PII and secrets with format-preserving placeholders before requests hit external models, then rehydrates responses on return. Claims 80% cost reduction by letting you use cheaper models on redacted payloads. Not a proxy — a pre-flight transformer.
+
+### fastn — Self-healing integration platform
+
+1,000+ pre-built connectors. Natural-language customization. Agents detect API changes and propose and test repairs automatically. Integration maintenance becomes agent work, not human monitoring.
+
+### Fere AI 2.0 — Autonomous trading hits regulated equities
+
+Expands from crypto and Polymarket to US stocks and ETFs. Explains strategies, shows historical sims. Autonomous execution within guardrails. Rare example of an autonomous agent operating in regulated markets, not just crypto.
+
+### Ant Group LingGuang 2.0 — China's sovereign proactive agent
+
+Cross-session memory. Long-running tasks. Alipay, email, DingTalk integration with consent. Proactive — asks clarifying questions, handles multiple tasks in a single semantic field. Domestic data only. Based on the Ouroboros self-developing framework. Claims 86.97% on Terminal Bench 2.1 with Opus 5.
+
+### OpenMOSS ZETA — Embodied agent plays GTA 6
+
+Qwen3.5-9B decision model plus an execution layer that drives a custom Xbox controller. Dual architecture: fast Policy model for actions, Brain system for long-term goals and memory. Trained on 4,000 hours of GTA 5 footage. Progressed about 20 hours through the GTA 5 story; plays parts of GTA 6. Execution system and inference infrastructure open sourced; model weights planned. They've been livestreaming 21+ hour sessions on X.
+
+### MacPaw Eney — Proactive macOS/iOS layer
+
+Understands cross-app context. Prepares next steps. Asks before acting. Copy-triggered suggestions. Bot-free meeting transcription. Morning Brief and Plan My Day workflows. Not a chat interface — a proactive OS layer.
+
+### Sber GigaAgent — Russia's sovereign universal agent
+
+Calendar, docs, email, research, reports, presentations. Persistent context. Feedback adaptation. Proactive multi-tasking. Domestic data only. Ouroboros framework. Claims 86.97% on Terminal Bench 2.1 with Opus 5. Positioned as a response to OpenClaw, Hermes, NemoClaw.
+
+### Grok Build (formerly Cursor) — SpaceX/xAI vertical integration
+
+$60 billion acquisition, rebranded December 7. Brand lineup: Grok for chat, Grok Build for coding, Grok Bot for AI teammates, Grok API for voice and image, Grok Origin as an agent-first code repository. Rewritten Agents Window in open beta. @Cursor tags become @Build in Slack, GitHub, Linear, Jira. First major IDE acquisition by a model company.
+
+### AWS Resolutions for Amazon Connect — Transactional customer service
+
+End-to-end refund workflow: look up order, verify delivery issue, send return label, initiate refund. 200+ system connectors. Unresolved cases route to a human with context. Shift from "conversational AI" to "transactional automation" with explicit guardrails — limits, audit trails, permissions as product requirements.
+
+---
+
+## Missed from Nov 24–30 (not in last run)
+
+### Prism Agent (Mirantis, Nov 24) — Enterprise long-running agent, Apache 2.0
+
+Keeps working after the chat ends. Goals, scheduled tasks, heartbeat checks, webhooks. Web UI, terminal, Slack, Teams, voice. Delegates coding to Claude Code or Codex. Tool risk gate, locked-in mode, Kubernetes-native. Mirantis Agent Platform is the commercial layer on top. Built for companies, not individuals — no Telegram, no WhatsApp.
+
+### DAIV 3.0 (Nov 25) — Self-hosted GitLab/GitHub coding agent, Apache 2.0
+
+Add the `daiv` label to an issue. Agent posts a plan as a comment. Reply `@daiv proceed` and it opens a merge request. Pipeline-aware fixes. Review interaction via `@daiv` mentions. Measured code review: found 150 of 352 known issues at 92.1% precision, about $0.31 per review on Claude Haiku 5.5. Egress-controlled sandboxes. Short-lived GitLab tokens. Headless browser option. Connects to GitLab CI or GitHub Actions via pipeline ID tokens. No per-seat pricing.
+
+### JetBrains Mellum2.1 Instruct (Nov 25) — Fast open coding model for agent workers
+
+12B MoE with 2.5B active params. Non-reasoning sibling of the Thinking variant. Direct answers. About 45% fewer tokens on agentic tasks — 73% fewer if you exclude tool calls. SWE-bench Verified at 40.4%, double the predecessor. Leads MultiPL-E code generation. GGUF builds plus MTP head for 1.8x faster generation. Designed as a fast worker alongside reasoning models in agent hierarchies.
+
+### IndyKite Intent Agent (Nov 10) — Authorization middleware, Apache 2.0
+
+Translates natural language into structured AuthZEN intents grounded in the enterprise knowledge graph. Verified identity binding — anti-impersonation. Audit log by default. A2A protocol. Not an agent that does work — an agent that authorizes work. Intent chaining for multi-agent workflows.
+
+### Fovia F.A.S.T. AI Coding Copilot (Nov 28) — Medical imaging vertical
+
+Connects AI assistants to Fovia's imaging SDK docs and examples. PACS vendors and medical imaging developers build apps faster. Domain-specific, not general.
+
+### Omneky Always-On AI Growth Agent (Nov 25) — Full-funnel marketing
+
+Brief to creative to targeting to launch to optimization, autonomously. Most marketing AI stops at creative. This owns the deployment and optimization loop too.
+
+---
+
+## Significant updates
+
+**Anthropic Claude Ship (Nov 23)** — Code Review GA plus PR Steward and Approvals in beta. Packaged agent flow for review, fix, approve. Observe-first rollout recommended.
+
+**Security: Agent permission attacks (Nov 24–26)** — CSA research note and papers show permission-prompt replies or context compaction can rewrite or launder authorization policy. Delete deny rules. Turn model summaries into 'user' text. Mitigations: treat agent permission replies and compaction summaries as untrusted. Lock critical deny rules into managed settings. Test in isolated Dev Containers.
+
+**VS Code 1.148 (Nov 25)** — Dev Container creation for agent sessions. keepAwakeWhileWorking mode. Improved agent chat performance. Agent Host Protocol 1.1.0.
+
+**GitHub Copilot billing (Dec 30 default)** — Org-owned repos will be billed to the org for code-review consumption unless you change it.
+
+**OpenHands** — Agent Canvas and Agent Server plus Software Agent SDK updates for self-hosted orchestration.
+
+**Pi 1.7.0 (Nov 27)** — Terminal session resume. Preserved Copilot prompt cache on thinking-level changes.
+
+**Kimi Code CLI (Nov 27)** — Redesigned model selection. Mobile-friendly menus. Fullscreen scrolling. Context injection.
+
+---
+
+## What I'm seeing
+
+Sovereign agents are real. Ant Group, Sber, OpenMOSS — each major region building its own. Domestic data, local frameworks, local benchmarks. The "universal agent" narrative is fragmenting along geopolitical lines.
+
+Deployment platforms are eating coding agents. Amplify Gen 3 doesn't compete with Cursor or Claude Code — it hosts them and handles the infra part agents suck at. The split: coding agent writes the app, deployment agent provisions the cloud. More of this coming.
+
+Transactional over conversational. AWS Resolutions, DAIV's MR workflow, Prism's goals — agents that execute workflows with guardrails, not just answer questions. Audit trails, approval gates, exception routing becoming standard product requirements.
+
+Permission models are the product. Shirudo with eBPF shields. Ferry with Slack approval rules. IndyKite with AuthZEN intents. CSA mitigations. The industry is converging on "granular, audited, human-in-the-loop by default" as the only way to ship agents in enterprise.
+
+Vertical agents winning. Fovia in medical imaging. Cloudera in hybrid data. fastn in integrations. Fere in trading. Omneky in marketing. General agents get attention. Domain agents get deployed.
+
+Cost collapse continues. Mellum2.1 Instruct at 2.5B active params matching 9B models. Amplify flat-rate pricing. DAIV at $0.31 per code review. You can afford frontier capabilities in loops now.
