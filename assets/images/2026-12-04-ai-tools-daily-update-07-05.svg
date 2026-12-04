@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#161b22;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a371f7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f78166;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3fb950;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1200" height="630" fill="url(#accentGrad)" opacity="0.03"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="100" y="200" font-size="56" font-weight="700" fill="#ffffff" letter-spacing="-1">AI Tools Daily</text>
+    <text x="100" y="270" font-size="28" fill="#8b949e" font-weight="400">December 4, 2026</text>
+    <rect x="100" y="290" width="200" height="4" fill="url(#accentGrad)" rx="2"/>
+    <text x="100" y="360" font-size="22" fill="#58a6ff" font-weight="500">Sovereign stacks • Silent swaps • $5 breakthroughs</text>
+    <g opacity="0.15">
+      <circle cx="950" cy="150" r="180" fill="#58a6ff"/>
+      <circle cx="1100" cy="500" r="220" fill="#a371f7"/>
+      <circle cx="150" cy="550" r="150" fill="#f78166"/>
+    </g>
+    <g stroke="#30363d" stroke-width="1" fill="none">
+      <line x1="100" y1="420" x2="1100" y2="420" stroke-dasharray="10,10" opacity="0.3"/>
+      <line x1="100" y1="480" x2="1100" y2="480" stroke-dasharray="10,10" opacity="0.2"/>
+    </g>
+    <text x="100" y="550" font-size="16" fill="#484f58">coetzeer.github.io/jekyll-theme-kactus</text>
+  </g>
+</svg>
