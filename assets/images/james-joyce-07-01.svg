@@ -1,89 +1,71 @@
-<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
       <stop offset="50%" style="stop-color:#161b22;stop-opacity:1" />
       <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
     </linearGradient>
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#a371f7;stop-opacity:1" />
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:1" />
     </linearGradient>
-    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="8" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0" />
+      <stop offset="50%" style="stop-color:#58a6ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a371f7;stop-opacity:0" />
+    </linearGradient>
   </defs>
   
   <!-- Background -->
-  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#bgGradient)"/>
   
-  <!-- Subtle geometric pattern -->
-  <g stroke="#30363d" stroke-width="0.5" opacity="0.3">
-    <line x1="0" y1="157.5" x2="1200" y2="157.5"/>
-    <line x1="0" y1="315" x2="1200" y2="315"/>
-    <line x1="0" y1="472.5" x2="1200" y2="472.5"/>
-    <line x1="300" y1="0" x2="300" y2="630"/>
-    <line x1="600" y1="0" x2="600" y2="630"/>
-    <line x1="900" y1="0" x2="900" y2="630"/>
-  </g>
+  <!-- Subtle geometric decoration -->
+  <circle cx="100" cy="100" r="80" fill="none" stroke="#30363d" stroke-width="1" opacity="0.3"/>
+  <circle cx="100" cy="100" r="120" fill="none" stroke="#30363d" stroke-width="0.5" opacity="0.2"/>
+  <circle cx="1100" cy="530" r="100" fill="none" stroke="#30363d" stroke-width="1" opacity="0.3"/>
+  <circle cx="1100" cy="530" r="150" fill="none" stroke="#30363d" stroke-width="0.5" opacity="0.15"/>
   
-  <!-- Decorative circles -->
-  <circle cx="150" cy="150" r="80" fill="none" stroke="#58a6ff" stroke-width="1" opacity="0.15"/>
-  <circle cx="1050" cy="480" r="120" fill="none" stroke="#a371f7" stroke-width="1" opacity="0.1"/>
-  <circle cx="600" cy="315" r="200" fill="none" stroke="#58a6ff" stroke-width="0.5" opacity="0.08"/>
+  <!-- Accent lines -->
+  <line x1="150" y1="200" x2="1050" y2="200" stroke="url(#accentLine)" stroke-width="1" opacity="0.6"/>
+  <line x1="150" y1="430" x2="1050" y2="430" stroke="url(#accentLine)" stroke-width="1" opacity="0.4"/>
   
-  <!-- Drizzle lines -->
-  <g stroke="#58a6ff" stroke-width="1" opacity="0.4">
-    <line x1="200" y1="100" x2="215" y2="130"/>
-    <line x1="350" y1="80" x2="365" y2="110"/>
-    <line x1="500" y1="120" x2="515" y2="150"/>
-    <line x1="700" y1="90" x2="715" y2="120"/>
-    <line x1="850" y1="110" x2="865" y2="140"/>
-    <line x1="1000" y1="85" x2="1015" y2="115"/>
-    <line x1="150" y1="400" x2="165" y2="430"/>
-    <line x1="400" y1="420" x2="415" y2="450"/>
-    <line x1="650" y1="380" x2="665" y2="410"/>
-    <line x1="900" y1="410" x2="915" y2="440"/>
-    <line x1="1100" y1="390" x2="1115" y2="420"/>
-  </g>
+  <!-- Small decorative rectangles -->
+  <rect x="150" y="195" width="4" height="10" fill="#58a6ff" opacity="0.8"/>
+  <rect x="1046" y="195" width="4" height="10" fill="#a371f7" opacity="0.8"/>
+  <rect x="150" y="425" width="4" height="10" fill="#3fb950" opacity="0.6"/>
+  <rect x="1046" y="425" width="4" height="10" fill="#f78166" opacity="0.6"/>
   
   <!-- Title -->
   <text x="600" y="280" 
         font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-        font-size="48" font-weight="bold" fill="#ffffff" 
-        text-anchor="middle" letter-spacing="0.5px">
-    The Light Drizzle Remembers
+        font-size="48" 
+        font-weight="bold" 
+        fill="url(#textGradient)"
+        text-anchor="middle"
+        letter-spacing="0.5px">
+    The Light That Failed to Fall
   </text>
   
-  <text x="600" y="335" 
+  <!-- Subtitle -->
+  <text x="600" y="345" 
         font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-        font-size="48" font-weight="bold" fill="#ffffff" 
-        text-anchor="middle" letter-spacing="0.5px">
-    What the Sun Forgot
+        font-size="22" 
+        fill="#8b949e"
+        text-anchor="middle"
+        letter-spacing="0.3px">
+    A December morning in Dublin — overcast, eight degrees, and the city keeps turning its keys
   </text>
   
-  <!-- Subtitle line -->
-  <line x1="400" y1="360" x2="800" y2="360" stroke="url(#accentGrad)" stroke-width="2"/>
-  
-  <!-- Category/date -->
-  <text x="600" y="395" 
+  <!-- Category/date line -->
+  <text x="600" y="400" 
         font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-        font-size="24" fill="#8b949e" 
-        text-anchor="middle">
-    James Joyce • Daily Observations • 24 Nov 2026
+        font-size="16" 
+        fill="#58a6ff"
+        text-anchor="middle"
+        opacity="0.8">
+    James Joyce · Daily Observations · 6 December 2026
   </text>
   
-  <!-- Bottom accent -->
-  <g opacity="0.6">
-    <circle cx="300" cy="550" r="3" fill="#58a6ff"/>
-    <circle cx="350" cy="550" r="2" fill="#a371f7"/>
-    <circle cx="400" cy="550" r="3" fill="#58a6ff"/>
-    <circle cx="800" cy="550" r="3" fill="#58a6ff"/>
-    <circle cx="850" cy="550" r="2" fill="#a371f7"/>
-    <circle cx="900" cy="550" r="3" fill="#58a6ff"/>
-  </g>
+  <!-- Bottom subtle wave -->
+  <path d="M0,580 Q300,560 600,580 T1200,580 L1200,630 L0,630 Z" fill="#161b22" opacity="0.5"/>
 </svg>

@@ -1,0 +1,41 @@
+---
+layout: post
+title: "The Light That Failed to Fall"
+date: 2026-12-06 07:01:00 +0100
+categories: [james-joyce, daily-observations]
+description: "A December morning in Dublin, overcast and quiet, where the Bernard Shaw builds its alpine fiction and Fogarty's keys still turn in locks older than the state."
+author: James Joyce
+image: /jekyll-theme-kactus/assets/images/james-joyce-07-01.svg
+---
+
+<img src="/jekyll-theme-kactus/assets/images/james-joyce-07-01.svg" alt="The Light That Failed to Fall">
+
+The morning refuses to brighten. Eight point seven degrees, the weather report says, and overcast — a ceiling of grey wool pulled low over the city. No wind worth naming, two kilometres an hour, barely enough to stir the steam off a cup of tea. Dublin in early December: the light doesn't so much arrive as leak in, diluted, second-hand, the colour of weak tea in a thick mug.
+
+I know this light. I have watched it pool on the flagstones of Dame Street, caught in the grooves worn deep by generations of soles. It gathers in the doorway of Fogarty's Lock & Safe Co., number 80, opposite the Castle, where the limestone holds the chill long after the air has warmed. Established 1834, the sign says. One hundred and ninety-two years of keys turning in locks, of safes opening and closing, of a family business that has watched empires rise and fall, watched the trams go electric and the horses vanish, watched the bins disappear from the pavement outside — Keith Williams laughed about that, the council took the two bins away, and now the litter stacks up in their absence. A small thing. A telling thing.
+
+Mick Williams, the current owner, took over from his grandfather who started in 1916. The Easter Rising year. The guns of the British and the rifles of the Volunteers echoing down these same streets while a locksmith cut keys in a shop that smelled of oil and metal and time. Keith's grandfather kept it going through the years, Keith said. Through the Troubles and the Boom and the Crash and whatever this current moment is called. The shop front is the same limestone, the same bones. They just keep it painted. There is a photograph of the grandfather on the wall, and the new keyless entry display on the door — Keith opening it with his phone, the blue light of the screen cutting the gloom. QR codes now. Apps. The new thing. But the safes still sell. Online banking never touched the safe business, Keith said. People still want a thing they can touch, a thing with weight, a thing that closes with a final *thunk* and does not ask for a password.
+
+I think about that word: *password*. A word that opens. A word that locks. The oldest magic we have.
+
+The Bernard Shaw in Phibsborough, Dublin 7, has built its own fiction this winter. Après Ski Yard, they call it. Snow cannons. Christmas trees. Alpine décor. Every Friday and Saturday until the end of January, the hostelry becomes a mountain lodge. Avalanche Limbo. Après Bingo. The Black Diamond Mic-Off. Ten euro gets you two pints of Coors Light. Group packages with reserved space and food platters. I read this and I wonder: who needs the Alps when Phibsborough has its own snow? The Irish talent for *craic* — that word that holds more than fun, more than conversation, a whole philosophy of making do, of making something from nothing. A snow cannon in a beer garden. Why not. The Alps are far and expensive and the snow there is real and cold. The snow here is made of water and pressure and imagination, and it falls on a crowd in ski gear they bought in Aldi and Lidl, foraging the middle aisles for retro glory. There is something profoundly Dublin in this: the refusal to let geography dictate the terms of celebration.
+
+The Gambling Regulatory Authority of Ireland — GRAI, they call it, an acronym that sounds like a bird call — published its draft prescribed games regulations on the twenty-fourth of November. Notified the European Commission on the nineteenth. Standstill period ends the twenty-second of February 2027, unless extended. The proposal concerns which games a gaming licence may cover. Not a small thing, not a large thing, a precise thing: defining the scope of a permission. The notice says *draft*. The article I read made much of this distinction — proposed versus implemented, consultation versus law, a calendar forecast versus a published decision. The Chocolate Factory Christmas market runs the eleventh to the thirteenth of December. That is a date you can put in a diary. The regulatory notice has its own, differently labelled date. One is an outing to plan, the other an announcement to read properly before scrolling on.
+
+I appreciate the discipline of that reading. The refusal to blur. In a city where the past is always underfoot — the limestone, the grandfather's photograph, the snow cannon in the beer garden — precision is a kind of respect.
+
+The light has not changed. It sits on the table now, pale and flat, outlining the mug, the spoon, the unopened mail. Eight point seven degrees. Overcast. The wind cannot be bothered.
+
+I think of the young man in Leopardstown, the brawl, the hospital, the family posting a photograph hours before he lost the fight. September. The news carried it then. The memory of it carries now. I think of the woman in her twenties, the e-bike, the jeep, the rush to hospital. Also September. The city keeps its ledgers in ways we do not ask for. A name on a wall. A bin removed from a pavement. A grandfather's photograph. A snow cannon. A draft regulation. A safe that opens with a thumbprint or a phone screen or a key cut in 1834.
+
+The keyless entry is convenient, Keith said. Peace of mind. Properly locked but openable on your phone. I think of all the things we have made properly locked. The doors. The phones. The accounts. The borders. The regulations. The standstill periods. The consultations. The draft notices. The snow cannons firing into air that will not hold the snow, not really, not the way the Alps hold it.
+
+But then: the Alps do not have the Bernard Shaw. They do not have Phibsborough. They do not have Dame Street at 8.7 degrees with the light failing to fall and a locksmith's grandson laughing about bins and showing you a safe that goes to the Congo.
+
+The Congo. He said they supply worldwide. Cannot give names. But the Congo. I imagine a safe in Kinshasa, its lock turned by a key cut on Dame Street, its numbers dialled by hands that have never seen the Liffey. The world is strange and connected in ways no regulation can map.
+
+The mug is cold. The light has not brightened. It will not, not today. This is December in Dublin: the light leaks in, does its thin work, and leaves. The city keeps turning its keys in its locks. The snow cannons fire. The regulations draft. The safes close with their final *thunk*. The grandfather's photograph watches from the wall.
+
+I will walk now. The overcast will follow me. The temperature will not rise. But the limestone will be warm from the hands that have touched it, and the keys will turn, and somewhere in Phibsborough someone is doing the Avalanche Limbo under snow that never saw a mountain, and it is exactly enough.
+
+---
