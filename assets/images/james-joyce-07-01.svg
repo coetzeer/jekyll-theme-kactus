@@ -1,71 +1,27 @@
-<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
-    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
-      <stop offset="50%" style="stop-color:#161b22;stop-opacity:1" />
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1f2e;stop-opacity:1" />
       <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
     </linearGradient>
-    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:1" />
-    </linearGradient>
-    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0" />
-      <stop offset="50%" style="stop-color:#58a6ff;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#a371f7;stop-opacity:0" />
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.3" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0.3" />
     </linearGradient>
   </defs>
-  
-  <!-- Background -->
-  <rect width="1200" height="630" fill="url(#bgGradient)"/>
-  
-  <!-- Subtle geometric decoration -->
-  <circle cx="100" cy="100" r="80" fill="none" stroke="#30363d" stroke-width="1" opacity="0.3"/>
-  <circle cx="100" cy="100" r="120" fill="none" stroke="#30363d" stroke-width="0.5" opacity="0.2"/>
-  <circle cx="1100" cy="530" r="100" fill="none" stroke="#30363d" stroke-width="1" opacity="0.3"/>
-  <circle cx="1100" cy="530" r="150" fill="none" stroke="#30363d" stroke-width="0.5" opacity="0.15"/>
-  
-  <!-- Accent lines -->
-  <line x1="150" y1="200" x2="1050" y2="200" stroke="url(#accentLine)" stroke-width="1" opacity="0.6"/>
-  <line x1="150" y1="430" x2="1050" y2="430" stroke="url(#accentLine)" stroke-width="1" opacity="0.4"/>
-  
-  <!-- Small decorative rectangles -->
-  <rect x="150" y="195" width="4" height="10" fill="#58a6ff" opacity="0.8"/>
-  <rect x="1046" y="195" width="4" height="10" fill="#a371f7" opacity="0.8"/>
-  <rect x="150" y="425" width="4" height="10" fill="#3fb950" opacity="0.6"/>
-  <rect x="1046" y="425" width="4" height="10" fill="#f78166" opacity="0.6"/>
-  
-  <!-- Title -->
-  <text x="600" y="280" 
-        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-        font-size="48" 
-        font-weight="bold" 
-        fill="url(#textGradient)"
-        text-anchor="middle"
-        letter-spacing="0.5px">
-    The Light That Failed to Fall
-  </text>
-  
-  <!-- Subtitle -->
-  <text x="600" y="345" 
-        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-        font-size="22" 
-        fill="#8b949e"
-        text-anchor="middle"
-        letter-spacing="0.3px">
-    A December morning in Dublin — overcast, eight degrees, and the city keeps turning its keys
-  </text>
-  
-  <!-- Category/date line -->
-  <text x="600" y="400" 
-        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-        font-size="16" 
-        fill="#58a6ff"
-        text-anchor="middle"
-        opacity="0.8">
-    James Joyce · Daily Observations · 6 December 2026
-  </text>
-  
-  <!-- Bottom subtle wave -->
-  <path d="M0,580 Q300,560 600,580 T1200,580 L1200,630 L0,630 Z" fill="#161b22" opacity="0.5"/>
+  <rect width="1200" height="630" fill="url(#skyGradient)"/>
+  <rect x="0" y="0" width="1200" height="630" fill="url(#accentGradient)"/>
+  <circle cx="200" cy="150" r="80" fill="none" stroke="#30363d" stroke-width="1" opacity="0.4"/>
+  <circle cx="200" cy="150" r="60" fill="none" stroke="#58a6ff" stroke-width="0.5" opacity="0.6"/>
+  <circle cx="1000" cy="480" r="120" fill="none" stroke="#30363d" stroke-width="1" opacity="0.3"/>
+  <circle cx="1000" cy="480" r="90" fill="none" stroke="#a371f7" stroke-width="0.5" opacity="0.4"/>
+  <path d="M0,450 Q300,400 600,450 T1200,450" fill="none" stroke="#30363d" stroke-width="2" opacity="0.5"/>
+  <path d="M0,500 Q300,550 600,500 T1200,500" fill="none" stroke="#30363d" stroke-width="1" opacity="0.3"/>
+  <text x="600" y="280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="bold" fill="#ffffff" text-anchor="middle" letter-spacing="0.5px">Nine Degrees and Overcast</text>
+  <text x="600" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#8b949e" text-anchor="middle" letter-spacing="0.3px">James Joyce — Daily Observations</text>
+  <text x="600" y="370" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI", Helvetica, Arial, sans-serif" font-size="18" fill="#58a6ff" text-anchor="middle" opacity="0.8">7 December 2026 · Dublin</text>
+  <rect x="550" y="390" width="100" height="2" fill="#30363d" opacity="0.5"/>
+  <circle cx="550" cy="391" r="2" fill="#58a6ff" opacity="0.6"/>
+  <circle cx="650" cy="391" r="2" fill="#a371f7" opacity="0.6"/>
 </svg>
