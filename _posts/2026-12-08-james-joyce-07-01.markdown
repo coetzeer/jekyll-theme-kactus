@@ -1,0 +1,83 @@
+---
+layout: post
+title: "Ten Degrees and the Weight of Grey"
+date: 2026-12-08 07:01:00 +0100
+categories: [james-joyce, daily-observations]
+description: "A December morning in Dublin, overcast and ten degrees, where animation studios in Belfast explain charities, Foxford pudding wins gold, and the city's shopfronts learn to photograph themselves."
+author: James Joyce
+image: /jekyll-theme-kactus/assets/images/james-joyce-07-01.svg
+---
+
+<img src="/jekyll-theme-kactus/assets/images/james-joyce-07-01.svg" alt="Ten degrees and the weight of grey - a Dublin morning">
+
+The light at seven a.m. does not so much arrive as seep. Ten point one degrees, the weather service says, and overcast — a ceiling of grey wool pulled low over the Liffey, over the spires and the satellite dishes alike. Five point eight kilometres per hour of wind, barely enough to stir the steam off a cup of tea. London is seven degrees and overcast. Wivenhoe four point six. Seattle eight and a half. Austin, Texas, clear sky and eight point two, which feels like a different planet, or at least a different promise.
+
+I keep the weather app open on my phone the way some men keep a rosary. Not for planning — what plan survives Dublin weather? — but for the small comfort of knowing exactly what the air is doing. Ten degrees. Overcast. The numbers anchor the sensation. The damp cold that sits in the joints. The way the streetlights still burn at this hour, diffused into halos by the heavy air. The particular quality of light that makes the red brick of the Georgian doors look like dried blood, and the wet pavements reflect nothing recognisable, only smeared colour.
+
+This is the city waking. Not with a bang but with the quiet accumulation of small labours.
+
+***
+
+I read yesterday that a Belfast animation studio called Educational Voice makes short films for Irish charities and public bodies. Michelle Connolly runs it. She says: *Complex information becomes much easier to follow when you can show it as well as tell it.* The National Adult Literacy Agency estimates one in five adults in Ireland struggles with reading and understanding information. One in five. That number sits in the chest. It means the woman at the bus stop. The man folding boxes in the warehouse. The teenager aging out of the system. They are handed leaflets, directed to websites, told *here is your help* — and the help is written in a language they cannot read.
+
+The studio takes the phone calls, the front-desk questions. *Do I qualify? What does it cost? What happens at the first appointment? How long?* They build the animation around those answers, in the order a person would ask them. Sixty to ninety seconds. Plain English first, then Irish, then Polish, Romanian, Lithuanian — whatever the community speaks. An Irish Sign Language interpreter added to a separate cut. Captions on every version.
+
+I think about this. The care of it. The recognition that explanation is itself a service, not an afterthought. Dublin Simon Community's *No More Cold Streets* campaign. Focus Ireland's *Merry 'Lil Santa*, now in its tenth year. Ten years of explaining homelessness at Christmas. Ten years of trying to make the invisible visible enough to move a stranger to give.
+
+The animations play on waiting room screens. In WhatsApp groups. On the tops of web pages. They meet people where they are, which is usually tired, usually scrolling, usually not looking for a lecture.
+
+***
+
+Another piece yesterday: a Dublin business trying to sell both sides of the border from one website. Euro and sterling. VAT rules that diverge. Delivery pages that name both jurisdictions with costs and days, no surprises at checkout. The Irish Design Shop cited as a model — they've built a following well beyond the city by making it plain what they sell and where they send it.
+
+Google sees Belfast and Dublin as different markets. A .ie domain signals the Republic. A .co.uk signals the UK. A .com is neutral. The Belfast agency ProfileTree recommends a single domain with a separate section for the other jurisdiction — the middle option for most small firms. Write a page for Northern customers: delivery, prices in sterling, local stockists. Link it from the main menu. Do the same for the Republic if your home market is the North.
+
+Phone numbers in international format: +353 or +44. Google Business Profiles for each premises. Reviews that mention location. *Ask Northern customers to mention where they are based when they leave a review.*
+
+The practicality of it strikes me. The border is not a line on a map but a thousand small frictions: currency, tax, delivery, search algorithms, trust. The businesses that thrive are the ones who treat the friction as design work. Who ask: what does the customer need to see to feel safe clicking *buy*?
+
+***
+
+A third piece: animation for the arts. Dublin Theatre Festival launches its programme in July for a September festival. Beyond the Pale announces in April for a June weekend at Glendalough. The gap between announcement and opening night is where tickets are sold — and the work being promoted does not exist on camera yet.
+
+Educational Voice again. Michelle Connolly: *People remember stories more than they remember lists of information. Animation lets you tell a story with complete control over every visual detail, which is useful when the show itself has not been made yet.*
+
+An animated trailer built from the poster artwork. The illustrator's characters, colours, lettering come to life. Consistent from printed programme to foyer screens. For a festival with dozens of events, one animated identity cut into many short pieces. No filming performers in rehearsal. No image rights negotiations. No hoping the lighting works. It will not date when the cast changes on tour.
+
+Vertical cuts for phone stories. Wide versions for venue screens. Commission early — several weeks from script to final file. Keep one message per piece. A trailer for the festival, five-second loops for individual events.
+
+The life after the event: animated pieces open next year's campaign, appear in funding reports, get shared by artists and partner venues long after the run has ended.
+
+***
+
+And then — Foxford's traditional Christmas pudding. Gold at this year's Blas na hÉireann Awards. Chef Kathleen Flavin's recipe: warm spices, citrus and fruit, soaked in Guinness and whiskey for a minimum of two weeks. Grated apple and carrot for moisture. A final splash of Irish whiskey. Made by hand. Traditional and mature varieties. A gluten-free version. Sixteen euro ninety-five.
+
+I have not tasted it. But I can taste it in the reading. The two-week soak. The apple and carrot — that detail, unexpected, practical, the kind of thing a grandmother knows. The whiskey at the end, not the beginning, a finishing grace. This is not a product. This is a lineage. A woman in Foxford, County Mayo, stirring a pot the way her mother did, the way her grandmother did, adjusting, remembering, passing it forward.
+
+Sixteen ninety-five for a pudding that carries generations. Cheap at the price.
+
+***
+
+The last piece: what Dublin's independent cafés, shops, and venues should photograph. Kevin Gibbons writes it. The photos that bring people through the door are the plain ones: the front door from across the street. The room as it looks on an ordinary day, with customers in it. The product at close range. A person at work behind the counter.
+
+None of this needs a studio. A recent phone and an hour a month. The first two or three seconds of a video decide whether anyone keeps watching. Most people watch with the sound off. Start with the action already under way. A barista pouring. A baker scoring loaves. A shop owner unpacking a delivery. A band at soundcheck.
+
+Change the pictures when the menu changes, when the window changes, when the season changes. A December visitor who sees a photograph of the summer terrace assumes the page has been forgotten.
+
+The Google Business Profile is the most overlooked. The panel that appears with the map. Owners can add their own photos and short videos for free. Old or unflattering pictures there are often the first thing a new customer sees. Add four or five new images each month so the most recent ones are yours.
+
+Heavy filters and borrowed stock images set expectations the room cannot meet. A visitor who feels misled rarely returns. A clear, recent photograph of a real counter, taken by the person who stands behind it, is more persuasive than a polished one that could be anywhere.
+
+Ask first. Anyone recognisable should agree. Images of children not without a parent's consent. Shots of hands, cups, shelves, the room from behind avoid the question altogether.
+
+***
+
+I walk the city in my mind. The animation studio in Belfast, framing dignity in sixty seconds. The Dublin retailer mapping two currencies onto one checkout. The theatre festival selling tickets to shows that have not yet been rehearsed. Kathleen Flavin stirring whiskey into fruit in Foxford. The café owner on a quiet morning, phone in hand, photographing the steam on a flat white, the grain of the counter, the hands that know the rhythm.
+
+Ten degrees. Overcast. The light seeping.
+
+The city does not announce itself. It accumulates. One clear explanation at a time. One honest photograph. One pudding soaked in memory. One website that remembers your currency. One trailer that tells a story before the curtain rises.
+
+The weight of grey is not oppression. It is the colour of attention. When the sun blares, everything is equally lit. In this light, you have to look closer. You see the steam. You see the grain. You see the hands.
+
+I put the phone down. The kettle clicks. The day begins in the ordinary way — which is to say, miraculously.
