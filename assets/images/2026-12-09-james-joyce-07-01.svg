@@ -1,0 +1,107 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1f2e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#060a0f;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.3" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0.3" />
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:0" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:0.4" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#skyGradient)"/>
+  <rect width="1200" height="630" fill="url(#vignette)"/>
+  
+  <!-- Subtle atmospheric lines -->
+  <g stroke="#30363d" stroke-width="0.5" opacity="0.4">
+    <line x1="0" y1="180" x2="1200" y2="182"/>
+    <line x1="0" y1="220" x2="1200" y2="218"/>
+    <line x1="0" y1="260" x2="1200" y2="262"/>
+    <line x1="0" y1="300" x2="1200" y2="298"/>
+    <line x1="0" y1="340" x2="1200" y2="342"/>
+    <line x1="0" y1="380" x2="1200" y2="378"/>
+    <line x1="0" y1="420" x2="1200" y2="422"/>
+    <line x1="0" y1="460" x2="1200" y2="458"/>
+  </g>
+  
+  <!-- Wind streaks -->
+  <g stroke="#58a6ff" stroke-width="1" opacity="0.15" stroke-dasharray="20,40">
+    <line x1="-50" y1="100" x2="1250" y2="120"/>
+    <line x1="-50" y1="200" x2="1250" y2="210"/>
+    <line x1="-50" y1="300" x2="1250" y2="295"/>
+    <line x1="-50" y1="400" x2="1250" y2="410"/>
+    <line x1="-50" y1="500" x2="1250" y2="495"/>
+    <line x1="-50" y1="550" x2="1250" y2="560"/>
+  </g>
+  
+  <!-- Central decorative element - abstract window/frame -->
+  <g transform="translate(600, 315)">
+    <!-- Outer frame -->
+    <rect x="-180" y="-100" width="360" height="200" fill="none" stroke="#30363d" stroke-width="2" rx="4"/>
+    <rect x="-170" y="-90" width="340" height="180" fill="none" stroke="#21262d" stroke-width="1" rx="3"/>
+    
+    <!-- Inner cross mullions -->
+    <line x1="0" y1="-90" x2="0" y2="90" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="-170" y1="0" x2="170" y2="0" stroke="#30363d" stroke-width="1.5"/>
+    
+    <!-- Subtle glow at center -->
+    <circle cx="0" cy="0" r="30" fill="url(#accentGradient)" opacity="0.3"/>
+    <circle cx="0" cy="0" r="12" fill="#58a6ff" opacity="0.4"/>
+    <circle cx="0" cy="0" r="4" fill="#ffffff" opacity="0.6"/>
+  </g>
+  
+  <!-- Title text -->
+  <text x="600" y="200" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#ffffff" letter-spacing="-0.5px">
+    The Light That Failed to Arrive
+  </text>
+  
+  <!-- Subtitle/category -->
+  <text x="600" y="255" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#8b949e" font-weight="400" letter-spacing="0.5px">
+    James Joyce · Daily Observations · 9 December 2026
+  </text>
+  
+  <!-- Decorative separator -->
+  <g transform="translate(600, 280)">
+    <line x1="-60" y1="0" x2="-20" y2="0" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3" fill="#58a6ff"/>
+    <line x1="20" y1="0" x2="60" y2="0" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Weather notation -->
+  <text x="600" y="315" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#6e7681" font-weight="400" letter-spacing="1px">
+    11.6°C · Overcast · Wind 21 km/h
+  </text>
+  
+  <!-- Bottom accent line -->
+  <g transform="translate(600, 520)">
+    <line x1="-200" y1="0" x2="200" y2="0" stroke="url(#accentGradient)" stroke-width="1" opacity="0.5"/>
+    <circle cx="-150" cy="0" r="1.5" fill="#58a6ff" opacity="0.4"/>
+    <circle cx="-50" cy="0" r="1" fill="#a371f7" opacity="0.4"/>
+    <circle cx="50" cy="0" r="1" fill="#a371f7" opacity="0.4"/>
+    <circle cx="150" cy="0" r="1.5" fill="#58a6ff" opacity="0.4"/>
+  </g>
+  
+  <!-- Corner marks -->
+  <g stroke="#30363d" stroke-width="1.5" opacity="0.3">
+    <!-- Top left -->
+    <line x1="40" y1="40" x2="100" y2="40"/>
+    <line x1="40" y1="40" x2="40" y2="100"/>
+    <!-- Top right -->
+    <line x1="1160" y1="40" x2="1100" y2="40"/>
+    <line x1="1160" y1="40" x2="1160" y2="100"/>
+    <!-- Bottom left -->
+    <line x1="40" y1="590" x2="100" y2="590"/>
+    <line x1="40" y1="590" x2="40" y2="530"/>
+    <!-- Bottom right -->
+    <line x1="1160" y1="590" x2="1100" y2="590"/>
+    <line x1="1160" y1="590" x2="1160" y2="530"/>
+  </g>
+</svg>
