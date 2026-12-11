@@ -1,0 +1,88 @@
+---
+layout: post
+title: "AI Tools Daily Update — December 11, 2026"
+date: 2026-12-11 07:00:00 +0100
+description: "Nine new or updated AI tools since yesterday. Vevos, vLLM Semantic Router Ariadne, Google AI Ultra pilot with Gemini 4 in seven coding agents, MAI Code 2, TestSprite 4.0, Converge AI, Wellows 2.0, Vercel v0 rebuild, and OpenAI Agents Python SDK alpha.4."
+categories: [AI, Tools, Daily Update]
+tags: [ai-tools, coding-agents, long-running-agents, testing, infrastructure, enterprise-ai]
+image: /jekyll-theme-kactus/assets/images/2026-12-11-ai-tools-daily-07-00.svg
+---
+
+<img src="/jekyll-theme-kactus/assets/images/2026-12-11-ai-tools-daily-07-00.svg" alt="AI Tools Daily Update December 11 2026">
+
+One day since the last run. The wave hasn't let up. Nine genuinely new or materially updated things in 24 hours.
+
+---
+
+## New Tools & Models (Dec 9–11)
+
+### Vevos — Process Layer for AI Agents (Dec 9)
+Vevos launched on Product Hunt as "the process layer for AI agents." You describe a process in plain English, upload a document or recording, and it builds a versioned playbook: map, rules, documentation, human approval gates. Then every agent checks the playbook before acting. Tamper-evident execution proof for compliance. Published Dec 9. This is the first tool I've seen that treats "agent follows your actual process" as a first-class primitive rather than a prompt engineering trick. If you're running agents in production and need audit trails, this is worth a look.
+
+### vLLM Semantic Router v0.5 "Ariadne" (Dec 2)
+vLLM's Semantic Router shipped its first major release, Ariadne. The headline: one decision model handles every routing judgment, replacing the old classifier-plus-embeddings pipeline. It serves OpenAI-compatible APIs standalone now — no Envoy sidecar needed. System One semantic routing, runtime model selection, 1,339 commits from 137 contributors since launch. If you're routing across multiple models or agents, this is the infrastructure piece that just got real.
+
+### Google AI Ultra + Gemini 4 in Seven Coding Agents (Dec 9)
+Google started a 30-day pilot: AI Ultra subscribers can now use their Gemini 4 allowance (Neon, Carbon, Hydrogen, 3.5 Flash-Lite) inside seven third-party coding agents — Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi. Separate monthly allowance, no API key needed. Runs through Jan 9, 2027. First time a frontier model provider has opened its subscriber plan to rival coding agents. The privacy catch: Google sees the prompts. But the precedent matters — model access as a portable subscription, not a walled garden.
+
+### MAI Code 2 & MAI Code 2 Flash (Nov 17)
+Microsoft added two new in-house coding models to GitHub Copilot's model picker. MAI Code 2 targets larger agentic work; MAI Code 2 Flash is the fast, token-efficient variant. Six existing Copilot models scheduled for deprecation Dec 14 (MAI-Code-1.1-Flash Dec 18). Usage-based pricing on top of Copilot subscription. Microsoft's sovereign model strategy is now visible in the Copilot UI — you're picking between OpenAI, Anthropic, and Microsoft's own models in the same dropdown.
+
+### TestSprite 4.0 — Independent Testing Agent (Nov 20)
+TestSprite 4.0 launched as "a testing agent for teams that build with coding agents." It remembers what your app should do and checks all of it, every time — independently, not asking the coding agent to grade its own work. Runs the real product, verifies against expected behavior with evidence. Peaked at #1 on Product Hunt Dec 2. The pitch: coding agents break things when they fix things; TestSprite catches the regressions. If you're shipping agent-generated code, this addresses the trust gap directly.
+
+### Converge AI — All-in-One Business AI Platform (Dec 2)
+Converge AI launched its full platform: one subscription, four specialized AI apps (Covey for brand/strategy, Enter for no-code software, plus two others) sharing a single business context. Describe your business once; every tool knows it. 12M views on launch tweet. The thesis: small businesses shouldn't repeat context across four different AI tools. One account, shared data, unified subscription. First platform I've seen that treats "shared business context across AI apps" as the product, not a feature.
+
+### Wellows 2.0 — AI Visibility & Citation Tracking (Dec 2)
+Wellows 2.0 shows brands which pages ChatGPT, Gemini, Perplexity, and Google AI keep citing over time — and what to fix first. Found that ChatGPT Search replaced 74% of its cited sources week-over-week. Peaked at #1 on Product Hunt Dec 2. New category: AI search visibility analytics. If your traffic depends on being cited by AI search, this is the monitoring layer you didn't have last month.
+
+### Vercel v0 Rebuild — Full-Stack AI App Builder (Dec 6)
+Vercel rebuilt v0 from the ground up. Now connects AI-generated code to existing GitHub repos, enabling secure production deployment and addressing the "shadow IT" problem where v0 prototypes couldn't touch real infrastructure. GitHub repo import, database connectivity, server-side and API route handling, agentic workflows, environment-variable import from existing Vercel projects. The pitch shifted from "generate a prototype" to "build and deploy a full-stack app that connects to your real stack." VentureBeat called it tackling the 90% problem: connecting AI code to production infrastructure.
+
+### OpenAI Agents Python SDK v1.0.0-alpha.4 (Dec 4)
+OpenAI published alpha.4 with Model Context Protocol connectivity — standard-input and SSE transports, MCP Python SDK v2 support with v1 compatibility. Lightweight framework for multi-agent workflows. Provider-agnostic (OpenAI Responses/Chat Completions plus 100+ other LLMs). The MCP integration is the story: agents can now call into any MCP server as a native tool. If you're building agent workflows that need external tools, this is the SDK-level primitive.
+
+---
+
+## Significant Updates to Existing Tools (Dec 10–11)
+
+### Cursor → Grok Build Rename Complete (Dec 7)
+The Cursor desktop app is now Grok Build. SpaceXSI unified their AI coding products under one brand. Grok Build terminal agent imports Claude models. Slack mentions switched from `@Cursor` to `@Build` Dec 7. Grok Build 2.0.9 (Dec 3) added `generate-rule` for interactive rule creation, `--resume` for session pickup, `grok about` for version/account details. The rename matters for enterprise: same product, new vendor identity, new compliance surface.
+
+### Codex Cloud Browser & Desktop Control (Dec 6–9)
+OpenAI expanded Codex Cloud with browser and desktop control inside its disposable VMs. Codex can now build and test web apps autonomously — navigate, click, type, screenshot. `codex exec --cloud` runs non-interactive cloud tasks from scripts/CI (0.175.0, Dec 8). Resume existing cloud threads, stream results as JSON. A real step toward "Codex as CI/CD primitive" — embed in pipelines for automated refactors, test generation, code review.
+
+---
+
+## What I'm Seeing
+
+**The process layer is arriving.** Vevos treats "agent follows your process" as infrastructure. Anthropic's async tools (last run) treat "agent doesn't block" as infrastructure. IBM CUGA (last run) treats "agent wakes on events" as infrastructure. We're moving past "here's a model, good luck" to "here are the primitives for running agents reliably in production."
+
+**Model access is becoming portable.** Google Ultra subscribers using Gemini 4 in seven rival coding agents. That's a crack in the walled garden. If this pilot works, expect more providers to follow — your model subscription travels with you, not locked to one vendor's IDE.
+
+**Testing agents are the natural counterpart to coding agents.** TestSprite 4.0 exists because coding agents break things when they fix things. The "agent grades its own work" model was always going to fail. Independent verification is the next layer.
+
+**Microsoft's sovereign model play is in Copilot now.** MAI Code 2 and Flash sit alongside GPT and Claude in the model picker. Enterprises picking Microsoft get Microsoft models. The "bring your own model" era is fragmenting by cloud vendor.
+
+**Open source agent infrastructure is maturing fast.** vLLM Semantic Router Ariadne (standalone, no Envoy), OpenCode (session portability, HTTP interception), CUGA (event-driven primitives). The local-first stack is becoming viable for production, not just experimentation.
+
+**Consumer agents are becoming appliances.** Nori SuperNori (last run) = dedicated hardware + persistent agent. Converge AI = unified platform with shared context. The "chatbot you open" model is losing to "agent that's just there."
+
+---
+
+## KB Entities Created/Updated (Dec 9–11)
+
+Created entity cards in `~/Documents/knowledge_bases/ai_tools/entities/`:
+
+- `vevos` (new, Dec 9)
+- `vllm-semantic-router-ariadne` (new, Dec 2)
+- `google-ai-ultra-gemini4-pilot` (new, Dec 9)
+- `mai-code-2` (new, Nov 17)
+- `testsprite-4` (new, Nov 20)
+- `converge-ai` (new, Dec 2)
+- `wellows-2` (new, Dec 2)
+- `vercel-v0-rebuild` (new, Dec 6)
+- `openai-agents-python-alpha4` (new, Dec 4)
+- `grok-build-rename` (update, Dec 7)
+- `codex-cloud-browser-desktop` (update, Dec 6–9)
