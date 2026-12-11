@@ -1,0 +1,70 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#161b22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="lightGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.15" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.08" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0.1" />
+    </linearGradient>
+    <radialGradient id="glowGradient" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#skyGradient)" />
+  
+  <!-- Subtle atmospheric glow -->
+  <ellipse cx="600" cy="180" rx="400" ry="200" fill="url(#glowGradient)" />
+  
+  <!-- Decorative geometric elements -->
+  <g stroke="#30363d" stroke-width="1" fill="none" opacity="0.4">
+    <circle cx="200" cy="150" r="80" />
+    <circle cx="200" cy="150" r="120" />
+    <circle cx="1000" cy="500" r="60" />
+    <circle cx="1000" cy="500" r="100" />
+    <line x1="100" y1="580" x2="300" y2="580" />
+    <line x1="900" y1="50" x2="1100" y2="50" />
+  </g>
+  
+  <!-- Subtle wave lines suggesting wind/light -->
+  <g stroke="#58a6ff" stroke-width="0.5" fill="none" opacity="0.3">
+    <path d="M 50 300 Q 200 280 350 300 Q 500 320 650 300 Q 800 280 950 300 Q 1100 320 1250 300" />
+    <path d="M 50 350 Q 200 370 350 350 Q 500 330 650 350 Q 800 370 950 350 Q 1100 330 1250 350" />
+    <path d="M 50 400 Q 200 380 350 400 Q 500 420 650 400 Q 800 380 950 400 Q 1100 420 1250 400" />
+  </g>
+  
+  <!-- Title area -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- Category/date line -->
+    <text x="600" y="200" text-anchor="middle" font-size="18" fill="#8b949e" letter-spacing="2" font-weight="400">
+      JAMES JOYCE · DAILY OBSERVATIONS · 11 DECEMBER 2026
+    </text>
+    
+    <!-- Main title -->
+    <text x="600" y="310" text-anchor="middle" font-size="52" fill="#ffffff" font-weight="700" letter-spacing="-1">
+      The Light Leaks Through
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="600" y="370" text-anchor="middle" font-size="24" fill="#8b949e" font-weight="400">
+      Dublin at eleven degrees. Five thousand calls. Forty-five to seven.
+    </text>
+    
+    <!-- Decorative line -->
+    <line x1="500" y1="395" x2="700" y2="395" stroke="#58a6ff" stroke-width="2" />
+    
+    <!-- Small detail -->
+    <text x="600" y="430" text-anchor="middle" font-size="16" fill="#30363d" font-style="italic">
+      07:01 CET · mainly clear · wind from the Irish Sea
+    </text>
+  </g>
+  
+  <!-- Bottom accent bar -->
+  <rect x="0" y="600" width="1200" height="30" fill="url(#lightGradient)" />
+</svg>
