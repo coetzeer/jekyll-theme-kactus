@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="100%" style="stop-color:#161b22"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="100%" style="stop-color:#a371f7"/>
+    </linearGradient>
+    <linearGradient id="coralGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f78166"/>
+      <stop offset="100%" style="stop-color:#ff9f6a"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle grid pattern -->
+  <g stroke="#21262d" stroke-width="0.5" opacity="0.3">
+    <line x1="0" y1="100" x2="1200" y2="100"/>
+    <line x1="0" y1="200" x2="1200" y2="200"/>
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="0" y1="400" x2="1200" y2="400"/>
+    <line x1="0" y1="500" x2="1200" y2="500"/>
+    <line x1="200" y1="0" x2="200" y2="630"/>
+    <line x1="400" y1="0" x2="400" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="800" y1="0" x2="800" y2="630"/>
+    <line x1="1000" y1="0" x2="1000" y2="630"/>
+  </g>
+  
+  <!-- Decorative circles -->
+  <circle cx="150" cy="150" r="80" fill="none" stroke="#58a6ff" stroke-width="1" opacity="0.15"/>
+  <circle cx="150" cy="150" r="60" fill="none" stroke="#58a6ff" stroke-width="1" opacity="0.1"/>
+  <circle cx="1050" cy="480" r="100" fill="none" stroke="#a371f7" stroke-width="1" opacity="0.15"/>
+  <circle cx="1050" cy="480" r="70" fill="none" stroke="#a371f7" stroke-width="1" opacity="0.1"/>
+  <circle cx="600" cy="315" r="120" fill="none" stroke="#f78166" stroke-width="0.5" opacity="0.08"/>
+  
+  <!-- Accent line top -->
+  <line x1="0" y1="0" x2="1200" y2="0" stroke="url(#accentGrad)" stroke-width="3"/>
+  
+  <!-- Title -->
+  <text x="600" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" 
+        font-size="48" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="-0.5px">
+    Seven AI Coding Agents in Six Weeks
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="290" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" 
+        font-size="24" font-weight="400" fill="#8b949e" text-anchor="middle">
+    November/December 2026 Roundup
+  </text>
+  
+  <!-- Divider -->
+  <line x1="500" y1="320" x2="700" y2="320" stroke="url(#coralGrad)" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Tool names as tags -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">
+    <!-- Row 1 -->
+    <g transform="translate(280, 380)">
+      <rect x="0" y="0" width="110" height="32" rx="16" fill="#21262d" stroke="#30363d"/>
+      <text x="55" y="21" fill="#58a6ff" text-anchor="middle">Pax</text>
+    </g>
+    <g transform="translate(410, 380)">
+      <rect x="0" y="0" width="120" height="32" rx="16" fill="#21262d" stroke="#30363d"/>
+      <text x="60" y="21" fill="#3fb950" text-anchor="middle">Garuda</text>
+    </g>
+    <g transform="translate(550, 380)">
+      <rect x="0" y="0" width="140" height="32" rx="16" fill="#21262d" stroke="#30363d"/>
+      <text x="70" y="21" fill="#a371f7" text-anchor="middle">Qwen Code</text>
+    </g>
+    <g transform="translate(710, 380)">
+      <rect x="0" y="0" width="90" height="32" rx="16" fill="#21262d" stroke="#30363d"/>
+      <text x="45" y="21" fill="#f78166" text-anchor="middle">Kiro</text>
+    </g>
+    
+    <!-- Row 2 -->
+    <g transform="translate(320, 430)">
+      <rect x="0" y="0" width="120" height="32" rx="16" fill="#21262d" stroke="#30363d"/>
+      <text x="60" y="21" fill="#ff9f6a" text-anchor="middle">Omi CLI</text>
+    </g>
+    <g transform="translate(460, 430)">
+      <rect x="0" y="0" width="140" height="32" rx="16" fill="#21262d" stroke="#30363d"/>
+      <text x="70" y="21" fill="#7ee787" text-anchor="middle">Lumo Code</text>
+    </g>
+    <g transform="translate(620, 430)">
+      <rect x="0" y="0" width="180" height="32" rx="16" fill="#21262d" stroke="#30363d"/>
+      <text x="90" y="21" fill="#d2a8ff" text-anchor="middle">DeepSeek dsh</text>
+    </g>
+  </g>
+  
+  <!-- Date badge -->
+  <g transform="translate(600, 520)">
+    <rect x="-80" y="-16" width="160" height="32" rx="16" fill="url(#accentGrad)" opacity="0.2"/>
+    <text x="0" y="6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" 
+          font-size="14" font-weight="500" fill="#8b949e" text-anchor="middle">Dec 2026</text>
+  </g>
+  
+  <!-- Bottom accent line -->
+  <line x1="0" y1="630" x2="1200" y2="630" stroke="url(#coralGrad)" stroke-width="3"/>
+</svg>
