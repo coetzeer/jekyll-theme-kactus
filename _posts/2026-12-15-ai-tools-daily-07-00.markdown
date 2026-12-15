@@ -1,0 +1,131 @@
+---
+layout: post
+title: "AI Tools Daily — December 15, 2026"
+date: 2026-12-15 07:00:00 +0100
+description: "Phone agents hit Google Play, a hardware compatibility tool drops, Aleph Alpha opens a bilingual MoE, and the coding agent release conveyor keeps moving."
+categories: [AI Tools, Daily Update]
+tags: [MementoAI, llmfit, Bienenelfe-Mini, Claude Code, Naver Bud, OpenClaw, Codex CLI, Google AI Ultra, OpenCode, GitHub Copilot]
+image: /jekyll-theme-kactus/assets/images/ai-tools-daily-2026-12-15.svg
+---
+
+<img src="/jekyll-theme-kactus/assets/images/ai-tools-daily-2026-12-15.svg" alt="AI Tools Daily December 15 2026">
+
+Two days since the last run. A phone agent went live in Korea. A hardware compatibility tool dropped. Aleph Alpha open-sourced a bilingual MoE. The coding agent release conveyor kept moving.
+
+---
+
+## New since December 13
+
+### MementoAI Click: phone agent that taps and swipes your apps
+
+South Korean startup MementoAI put Click on Google Play December 14. It operates installed Android apps directly — tapping, swiping, navigating permissions, auth screens, payment flows, error recovery — without requiring per-app integrations. Launch comes one day before South Korea's government-backed "AI for All" service rollout. 
+
+Mobile operators and app developers should test agents against real device workflows. The important distinction: can an agent reliably complete tasks across existing apps without requiring every app to build a new integration?
+
+**Category:** Long-running agent / Phone agent  
+**Type:** Commercial  
+**Cost:** Free on Google Play (freemium expected)
+
+---
+
+### llmfit: "which models run on my hardware?" in one command
+
+Terminal tool that inspects your CPU, RAM, GPU, VRAM, and accelerators (NVIDIA/AMD/Apple Silicon/multi-GPU), then ranks hundreds of open-source LLMs by which quantizations actually fit and how fast they should run. Solves the #1 local AI problem: manual doc-checking and trial-and-error. No account, no telemetry, runs offline. Single command: `llmfit --cli --limit 10`. 2.6K GitHub stars by December 12. Apache-2.0.
+
+**Category:** Other / Hardware compatibility CLI  
+**Type:** Open source  
+**Cost:** Free
+
+---
+
+### Bienenelfe-Mini: Aleph Alpha's bilingual MoE that runs on one GPU
+
+English-German mixture-of-experts model with 11.9B total parameters, only 0.65B active per token. Runs on a single GPU (FP8 ~12.2 GB, BF16 ~23.8 GB). Native training context 262K tokens. Released December 12 under Apache 2.0 on Hugging Face with checkpoints for every training stage (Base/SFT) — you can restart training from any point. Explicitly a research model, not for production deployment. Available via `aleph-alpha-inference` + vLLM.
+
+**Category:** Other / Research model  
+**Type:** Open source  
+**Cost:** Free (open weights, Apache 2.0)
+
+---
+
+### Claude Code 2.1.347: /eval-builder and security hardening
+
+December 14 release adds `/eval-builder` (beta on paid plans) to test `/code-review` against past PRs and see if REVIEW.md changes actually help. Also blocks destructive `rm` on home folder/disk, adds `/desktop` handoff, prompt-cache fixes, security hardening, MCP task support, auto mode permission prompts, and multi-platform stability fixes. Extraordinary velocity continues: 45+ features in Q1 2026 alone, now steady December cadence.
+
+**Category:** Coding agent  
+**Type:** Commercial  
+**Cost:** Claude Pro/Max/Team/Enterprise plans
+
+---
+
+### Naver Bud: Korea's next personal AI agent (rumored Dec 16)
+
+Naver settled on "Bud" as the name for its personal AI agent, with employee testing underway. Rumored launch as early as December 16 per Seoul Economic Daily. Core pitch: deep integration with Naver Place, Maps, Pay, Store plus user-generated content (reviews, blogs, cafes, search history) — transaction-layer capability for finding/booking restaurants with local data, reviews, and payment rails in one flow. Expected standalone app. Partner program planned for outside retailers. Naver has not confirmed the date; treat as possibility.
+
+**Category:** Long-running agent / Personal assistant  
+**Type:** Commercial  
+**Cost:** Unknown (likely free with premium tiers)
+
+---
+
+### OpenClaw 2026.12.12-beta.2: GPT-6.3 Astra with Codex runtime
+
+December 12 beta adds GPT-6.3 Astra with bundled Codex runtime and Persistent reasoning on supported routes. Audio transcription can use GPT-6.3 Astra when explicitly selected. OpenClaw continues steady Apache 2.0 releases through 2026 (2026.4.x series consolidated security findings; Active Memory plugin changed context retrieval from static to dynamic).
+
+**Category:** Long-running agent / Personal assistant framework  
+**Type:** Open source (Apache 2.0)  
+**Cost:** Free (self-hosted)
+
+---
+
+### Codex CLI 0.177.3: GPT-6.3 Astra default, 99 releases in 11 days
+
+December 11 stable makes GPT-6.3 Astra the default model in bundled catalog and available on Amazon Bedrock/Google Vertex AI. December 9+ removes GPT-5.6 Sol/Terra from model picker for most users; threads auto-switch to GPT-6.2/6.1 on next message from December 23. CLI 0.173.0 (Dec 2) adds admin controls for daemon updates and PreToolUse hook blocking. CLI 0.174.0 (Dec 4) adds `codex --cloud` for cloud chats, signed plugin archives, Linux/Windows sandbox limits via symlinks. 99 GitHub releases December 1-11 (6 stable). Rust CLI, persistent WebSocket (80% less round-trip overhead).
+
+**Category:** Coding agent  
+**Type:** Open source (MIT)  
+**Cost:** Free CLI; pay-per-token via OpenAI API
+
+---
+
+### Google AI Ultra + Gemini 4 Pilot: portable model subscription across 7 coding agents
+
+December 9 launch: Google AI Ultra subscribers get a separate monthly allowance to use Gemini 4 models (Neon, Carbon, Hydrogen, 3.5 Flash-Lite) inside seven third-party coding agents — Amp, fx (Vercel), Hermes Agent, omp, OpenClaw, OpenCode, Pi — through January 9, 2027. No separate API key; uses existing Ultra subscription. First time a frontier model provider opened its subscriber plan to rival coding agents. Precedent for model access as portable subscription rather than walled garden.
+
+**Category:** Model access / Coding agents  
+**Type:** Commercial (pilot program)  
+**Cost:** Included with Google AI Ultra subscription
+
+---
+
+### OpenCode 2.5.1: desktop UX polish and memory management
+
+December 9 release: faster desktop tab strip (titlebar no longer does work per tab for every other tab), pickers stay in sync across TUI and desktop windows, image history management (oldest replaced with placeholder when session exceeds 25 MiB), cut reverts at reverted message's place, desktop settings in own window with live cross-window sync, searchable theme popover with 5-color preview. Rapid cadence since v2 rewrite (November 2026). BYOK, MCP support, plugin system, git integration, no telemetry.
+
+**Category:** Coding agent  
+**Type:** Open source (MIT)  
+**Cost:** Free
+
+---
+
+### GitHub Copilot programmatic tool calling: preview
+
+December 13/14 public preview: instead of asking the model to return after every tool call, Copilot can generate a short JavaScript program that chains multiple local tool calls and returns a consolidated result. Covers CLI, app, VS Code, and SDK. Reduces round trips for multi-step workflows with dependent inputs/outputs. Shifts risk into generated orchestration code — teams need to review permissions, tool boundaries, logging, data passing. Enable only in sandbox repository first.
+
+**Category:** Coding agent / SDK feature  
+**Type:** Commercial  
+**Cost:** Part of Copilot plans
+
+---
+
+## What I'm seeing
+
+Phone agents are crossing the threshold from demo to distribution. Click on Google Play is the first mainstream Android agent that works with existing apps — no integrations required. Korea's "AI for All" push makes it a national-scale experiment. Naver Bud (if it ships) doubles down on the same thesis: own the transaction layer by owning maps, payments, commerce data.
+
+Local LLM tooling is maturing. llmfit solves the hardware compatibility guesswork that blocks adoption. Bienenelfe-Mini shows frontier labs publishing full training artifacts (every checkpoint, Apache 2.0) for research models — a transparency signal.
+
+Coding agents are in a release war. Codex shipped 99 tags in 11 days (6 stable). OpenCode polishes desktop UX weekly. Claude Code adds eval tooling for review configs. Copilot adds programmatic tool calling. The harness layer (MiniMax, DeepSeek, Weave, aoci) keeps optimizing context and token efficiency — same model, 2.3x token spread across top wrappers.
+
+Google's Ultra pilot is the most interesting strategic move: portable model subscription across rival agents. If it works, expect every provider to follow. The walled garden is cracking.
+
+Open source keeps winning the infrastructure layer. Apache 2.0 / MIT across the board: MiniMax, DeepSeek, Hermes, aoci, Weave, zword, llmfit, Bienenelfe-Mini, OpenClaw, OpenCode. Commercial plays are managed hosting, vertical workflows, or model access subscriptions.
