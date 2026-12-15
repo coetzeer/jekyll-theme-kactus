@@ -1,0 +1,91 @@
+---
+layout: post
+title: "Eleven Point Nine and the Weight of a City"
+date: 2026-12-15 07:01:00 +0100
+categories: [james-joyce, daily-observations]
+description: "A December morning in Dublin, light drizzle at 11.9°C, and the city's quiet conversations about rent, transport, and what it means to stay."
+author: James Joyce
+image: /jekyll-theme-kactus/assets/images/2026-12-15-james-joyce-07-01.svg
+---
+
+<img src="/jekyll-theme-kactus/assets/images/2026-12-15-james-joyce-07-01.svg" alt="Dublin morning light through drizzle">
+
+The kettle sighs. Steam curls against the window where December has pressed its face — eleven point nine degrees, the weather report says, light drizzle. I read it and feel the number settle in my bones. Not cold enough to bite. Cold enough to linger. The kind of morning where the air holds moisture like a held breath.
+
+Light drizzle. *Lichte regen*. The Dutch have a word for it. The Irish have fifty. Soft day. Grand soft day. It'll clear. It never clears. The drizzle doesn't fall so much as suspend itself, caught in the sodium glow of the streetlamps still burning at seven a.m. Each droplet a tiny lens. Through them the city refracts: the red brick of the Georgian doors, the black railings slick with it, the plane trees on the quays shaking off the night.
+
+I walk. Not with purpose. The purpose finds me.
+
+---
+
+The Liffey runs grey-brown beneath Butt Bridge. Same river, different light. The festival they held in September — the Liffey Festival, they called it, as if the river needed a festival to exist — brought tall ships and katakanus and a jet pack performer hovering above the water like a question mark. The *Pelican of London* at Sir John Rogerson's Quay, its rigging traced against the September sky. Pat Liddy talking Viking Dublin. Donal Fallon on the dockworkers' stories. The Dublin Dock Workers Preservation Society remembering aloud. The flotilla on Sunday evening, Glasshouse Ensemble playing as boats drifted toward the port.
+
+I didn't go. I read about it in *Totally Dublin* and felt the old tug — the river as witness, the river as spine. The Liffey doesn't need a festival. The festival needs the Liffey. But still. Two days in September when the quays became something other than thoroughfares. When you could step aboard a Revenue cutter and touch the steel that patrols the coast. When the 106th Liffey Swim cut through the heart of the city, swimmers' arms flashing in water that has held everything: Viking longships, Guinness barges, the ashes of the Custom House, a thousand discarded shopping trolleys, the reflection of the Ha'penny Bridge at midnight.
+
+Now December. The river runs slower. Colder. The drizzle blurs the line between water and sky.
+
+---
+
+A woman on the 16 bus — the one that crawls up Drumcondra Road — counts coins into her palm. The fare went up in September. Fifteen percent average, they said. Thirty percent on some routes. The 90-minute Leap fare: two euro became two-thirty. Doesn't sound like much. Until you multiply it. Twice a day. Five days. Fifty-two weeks. Three hundred euro a year. Three hundred euro is a week's groceries. Three hundred euro is the difference between the heating and not.
+
+Councillor Feljin Jose said it from Phibsborough: *I live in Phibsborough and for me to go into town was €1.50, that was the short fare. It's now €2. It's a 50 cent increase per journey. Twice a day that's a euro a day, it's over €300 a year. I didn't get an excise cut, I didn't get a VAT cut on my restaurant.*
+
+The words stay with me. The specificity. One euro fifty. Two euro. Fifty cent. Three hundred euro. Numbers that breathe. Numbers that eat.
+
+Councillor Hazel Chu called it irresponsible. Twenty million more passenger journeys last year, she said. Six percent increase. *The data clearly shows* an uptick when fares drop. Councillor Conor Reddy: *outrageous*. People Before Profit want free transport. Sinn Féin wants the price brought down. The Minister for Transport, Darragh O'Brien, said fare increases were a possibility. *Sustainable model*, he said. *Affordable*, he said.
+
+The bus lurches. The woman pockets her coins. The drizzle streaks the window into vertical lines. I think of the fuel protests in April. The government cut taxes, recalled the Dáil. Tax breaks for Supermac's and McDonald's. But the bus fare goes up. The left hand doesn't know what the right hand is doing, said Councillor Daithí Doolan. *And unfortunately the right hand is dominating the debate by increasing the cost of public transport.*
+
+The bus stops. A young man gets on, wet hair, backpack. He taps his card. The machine beeps. Two-thirty. He doesn't flinch. Maybe he can afford not to flinch. Maybe he's learned not to show it.
+
+---
+
+The rental figures landed in September too. Nine point one percent inflation for new tenancies. Q1 2026. The standardised average rent in Dublin: two thousand three hundred thirty-five euro. In Q1 2016 it was one thousand three hundred thirty-seven. A thousand euro more in a decade. Limerick City: twenty point nine percent annual increase. Twenty point nine.
+
+Rory Hearne: *shocking, worse than expected. They fulfilled all the worst fears... rents have increased nationally 9% year on year — for someone paying 20,000 a year on rent that's around a 2,000 euro a year increase. These are massive, massive amounts of money that people — in the middle of a cost-of-living crisis — are going to be expected to pay.*
+
+Eoin Ó Broin: four thousand eviction notices between April and June. Four thousand. Not a metaphor. Four thousand doors locked. Four thousand lives packed into boxes. The RTB will fine landlords two hundred euro for non-compliance from September 14. Two hundred euro. The price of a week's rent in some rooms.
+
+Taoiseach Micheál Martin at the Child Poverty Summit in Ballymun: *Supply is the fundamental challenge... We want to make more progress this year... We did have to make that change to the rental market. It has had potentially impacts.*
+
+*Potentially impacts.* The phrase hangs in the air like the drizzle. Four thousand notices. Nine point one percent. Two thousand three hundred thirty-five euro. A child poverty summit. The words don't meet the numbers.
+
+---
+
+Second most expensive city in Europe for remote workers. Only London costs more. Twenty-eight hundred four euro a month before coworking. Three thousand one hundred twenty-four with it. Six percent surge in a year. Average monthly rent: two thousand forty-three. Joe Wilson from bunq: *Remote working has fundamentally changed the relationship between where people live and where they work.*
+
+Changed it for whom? The ones who can choose. The ones with laptops and leverage. The ones who can say *I'll work from Lisbon* or *Valencia* or *Berlin* or *Amsterdam* — all offering *much better value*. Dublin remains an *attractive international city*. Attractive to capital. Attractive to the ones who bring it. The rest of us walk the quays in the drizzle and count.
+
+---
+
+Katie Taylor fights at Croke Park on Saturday. Flora Pili. Unbeaten. Eighty thousand fans. Three-time undisputed world champion seeking to end it there. Westlife performing. *Honoured*, they said. *She has inspired the whole country and we couldn't be prouder to perform for her at Croke Park, a stadium that also means so much to us.*
+
+Thirteen nights at the 3Arena starting September 10. Record-breaking residency. Shane Filan, Nicky Byrne, Kian Egan. The pop legends and the boxing legend. Bray and Dublin. The ring walk. The final bell. The sound of eighty thousand voices rising — not for a nation, not for a flag, for a woman from Bray who put on gloves and made the world watch.
+
+I think of the Liffey Swim. One hundred sixth year. Swimmers cutting through the heart of the city. Rory O'More Bridge to Custom House Quay. The river that made Dublin. The fighter who made Dublin watch. Different currents. Same city.
+
+---
+
+The drizzle thickens. My coat absorbs it. The plane trees on the quays are skeletons now, November took the leaves. The Custom House dome catches the low light, copper-green against the grey. A gull cries. A tram bell. The city waking in increments.
+
+Eleven point nine degrees. Light drizzle. The numbers from the weather report. The numbers from the transport authority. The numbers from the Residential Tenancies Board. The numbers from bunq. The numbers from Croke Park: eighty thousand. Thirteen nights. Three-time. Final.
+
+Numbers are the city's pulse. But the pulse isn't the life. The life is the woman counting coins. The young man tapping his card. The swimmers in September. The dockworkers' memories. The jet pack hovering. The river that doesn't care about festivals or fare increases or rental inflation or remote work indices or boxing matches. The river that was here before the Vikings and will be here after the last Leap card beeps.
+
+I turn onto O'Connell Street. The Spire pierces the drizzle, a needle stitching sky to pavement. The Christmas lights are up — red and gold and green strung across the street, waiting for darkness to mean something. The GPO stands where it stood in 1916, bullet holes still in the columns if you know where to look. History as texture. Not monument. Texture.
+
+A busker near the Luas stop plays *The Auld Triangle* on a battered guitar. *A hungry feeling came o'er me stealing / And the mice were squealing in my prison cell.* His case has a few coins. I add mine. Two euro. The old fare. The new fare. It doesn't matter to him. The song matters. The rain on the strings. The voice that cracks on *prison cell* and keeps going.
+
+---
+
+The kettle will have boiled again by now. The tea steeped. The morning settling into its shape. I'll read the rest of the papers. The VKS spin-off filming near Dublin. The e-scooter ban delayed. The Paddy Power shops closing. The Berlin airport evacuation. The Iceland car crash. The missing boy in Jobstown. The world pressing in at the edges of the local.
+
+But for now: eleven point nine. Light drizzle. The Liffey grey-brown. The Spire stitching. The busker's guitar. The woman's coins. The young man's tap. The fighter's gloves. The river's indifference. The city's insistence.
+
+*Soft day. Grand soft day. It'll clear. It never clears.*
+
+And maybe that's enough. The drizzle on the window. The steam from the kettle. The weight of a city held in numbers and nerves and the quiet stubbornness of showing up, again, on a Tuesday in December, when the light is thin and the air is wet and the kettle sighs.
+
+---
+
+*Photograph: Dublin morning, December 2026. Light drizzle, 11.9°C. The Liffey at Butt Bridge. The Spire through rain. A busker's case. The numbers and the nerves.*
