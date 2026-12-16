@@ -1,0 +1,98 @@
+---
+layout: post
+title: "AI Tools Daily — December 16: Korea gets two agents, Google drops Lyria 4, NVIDIA open-sources a decision model"
+date: 2026-12-16 07:00:00 +0100
+description: "Meta Muse launches in India, Naver Bird in Korea, Lyria 4 for music co-production, Gemini Decision 2, Nemotron 3.5 Decision (open), Sakana Code, Praex, and 10 vertical agents in one day"
+categories: [AI Tools, Daily Update]
+tags: [meta, naver, google, nvidia, openai, sakana, praex, music-generation, decision-models, personal-agents, vertical-ai]
+image: /jekyll-theme-kactus/assets/images/2026-12-16-ai-tools-daily-07-00.svg
+---
+
+<img src="/jekyll-theme-kactus/assets/images/2026-12-16-ai-tools-daily-07-00.svg" alt="AI Tools Daily December 16 header">
+
+One day since the last run. The pace hasn't let up.
+
+---
+
+## Korea becomes the personal agent battleground
+
+Meta Muse launched in India on iOS and WhatsApp (Android coming). It plugs into 20-plus Indian services at launch — Zomato, Swiggy, Blinkit, BookMyShow, MakeMyTrip, ixigo, Paytm Travel, Urban Company, BigBasket, JioMart, Uber Parcel, Practo, Orange Health Labs, cult.fit, Ultrahuman, Razorpay Shop, Woohoo. Handles complex multi-step tasks: builds shopping carts, books travel, negotiates bills, creates trackers, itineraries, study guides, dashboards. Keeps working after you close the app. Muse Secure VM stores credentials; Meta says it can't see passwords or payment info. Approval required for significant actions. Free tier plus paid plans: Power ₹1,999/mo (500M weekly tokens), Maximum ₹10,900/mo (3B weekly tokens). Rival agents (Instinct) got booted off WhatsApp in India days before launch — antitrust scrutiny in EU and Brazil.
+
+Naver Bird launched in Korea the same day, available from 10am. Everyday tasks: search, shopping, restaurant reservations via Naver ecosystem. Claims 8x faster execution versus competitors on coupon price comparison and room availability. Proactive: monitors lifestyle patterns (hair salon every two months → suggests booking). Dedicated repository for chat logs, proprietary encryption key management. Competes with Muse, OpenAI's Dots, and Pickle in Korea.
+
+Korea now has three serious contenders: Bird, Muse, and MementoAI Click (Dec 14). The pattern is clear: own the local transaction layer — maps, payments, commerce data — and you win the market. Naver has the ecosystem; Meta has WhatsApp's 500M Indian users. Both are betting on vertical integration over general chat.
+
+---
+
+## Decision models are the new primitive
+
+Three drops in 48 hours:
+
+Gemini Decision 2 (Google) ties for first on the Artificial Analysis Decision Index at 79, up 13 points from the previous generation. End-to-end API latency 120-170ms.
+
+Nemotron 3.5 Decision (NVIDIA) is an open, customizable 8B model. Input: state, question, options — outputs probability per option without generating text. Median single-GPU latency ~18ms, fastest among 5B-10B parameter models on the Decision Index. Supports fast and accurate modes. Open weights — a genuine open-source entry in this space.
+
+Plus GitHub Copilot decision models and aiXcoder aiXdecision-4B from Dec 12-13.
+
+The architecture is settling: small fast model for routing, classification, escalation; big model for reasoning. Nemotron at 18ms changes the economics — you can put a decision model in every loop.
+
+---
+
+## Music generation gets serious tooling
+
+Lyria 4 (Google DeepMind) isn't "type prompt, get song." It's structured co-production: creates a timestamped song structure plan before generating, supports uploading your recordings as audio references, editing individual sections and instruments, restyling entire tracks, translating lyrics across languages. Renders at 48kHz, up to 5 minutes. This is the first music model that feels like a DAW plugin rather than a slot machine. 48kHz/5min is production-usable.
+
+---
+
+## Sakana bets on an integrated stack
+
+Sakana Code (Apache 2.0) ships with Fugu Max v2, a new orchestration model. Default pairing: agent + orchestration model as an integrated stack. API pricing: $1/$4.5/$0.1 per 1M input/output/cached tokens. Most coding agents are model-agnostic wrappers. Sakana ships agent and orchestration model as a pair, priced per token. If Fugu Max v2 actually orchestrates better than generic prompting, this could be a new model: vertically integrated agent stacks with their own economics.
+
+---
+
+## More new stuff
+
+OpenAI Skydive (Dec 14): realtime voice computer-use mode for ChatGPT/Codex. Operates a Mac in real time as you speak or type. 17-26x faster than the old approach. New input paradigm.
+
+Qwen + Apple Intelligence in China (Dec 15): Qwen accessible via Siri on eligible iPhone, iPad, Mac. Visual Intelligence for photos and objects. Writing Tools support drafting and generating images.
+
+Meta Muse native Windows app (Dec 15/16): Native (not PWA) via Microsoft Store. Uses Microsoft Execution Containers (MXC) for security — restricts file and network access. File read/edit, app control, mouse clicks, text input, screenshots. Optional permissions, auto-start. First native desktop OS integration for Muse.
+
+Praex (Dec 16): Coding agent built on its own model family post-trained from open weights: Velox II (free/fast), Faber II (Pro/deeper reasoning), Lucia II (frontier, coming soon). Terminal agent open source (MIT). Free tier, Pro $20/mo. Bold bet: own model family + free tier on it.
+
+BitterSecurity Decepticon (Dec 16): Autonomous hacking agent for red team operations.
+
+---
+
+## Ten vertical agents launched in one day
+
+toollist.ai lists 10 launches on Dec 16 alone:
+
+1. S5 Stratos — Retail assortment/buying with AI demand forecasts
+2. Stella Automotive AI — Phone agents answering calls, booking dealer service
+3. EditAI — Problem-based school projects tied to curriculum
+4. Wokelo — AI research agents for due diligence/deal work
+5. Knowbase.ai — Chat with documents/recordings with citations
+6. Dropzone AI — Agents investigating security alerts for SOC teams
+7. BridgeWise — Investment AI embedded for brokers/banks
+8. Document Crunch — Risk detection in construction contracts/specs
+9. Reshape Biotech — Automated plate imaging/analysis in microbiology labs
+10. Mimica — Record desktop work, map processes, build AI agents
+
+General agents get headlines; vertical agents get deployed. The "AI for X" wave is here and it's not slowing.
+
+---
+
+## What I'm taking away
+
+Open source keeps winning the infrastructure layer. Nemotron 3.5 Decision at 8B/18ms is a genuine open alternative to proprietary decision models. Sakana Code (Apache 2.0) adds another open coding agent. The harnesses, decision models, orchestration — becoming free. You pay for model tokens and vertical workflows, not the agent framework.
+
+Meta's platform power play is aggressive. Booting rival agents off WhatsApp in India days before launching Muse there. Antitrust noise in EU and Brazil is real. But 500M WhatsApp users in India is a distribution advantage no startup can match. "Personal superintelligence through apps people already use" — 10M+ US/Canada users per Zuckerberg.
+
+Windows becomes an agent OS. Muse native Windows app with MXC containers. Microsoft's "building Windows for hybrid intelligence" blog from October is shipping. Expect more agents to get native Windows builds with containerized permissions. The OS is becoming the permission layer.
+
+Korea is the canary. Three serious personal agents in one market (Bird, Muse, Click) all launching within days. The winner won't be the smartest model — it'll be the one that owns the transaction layer.
+
+---
+
+*Raw KB update: [raw_summary_2026-12-16.md](/raw_summary_2026-12-16.md)*
