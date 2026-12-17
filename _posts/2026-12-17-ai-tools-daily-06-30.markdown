@@ -1,0 +1,110 @@
+---
+layout: post
+title: "AI Tools Daily — December 17, 2026"
+date: 2026-12-17 06:30:00 +0100
+description: "Google ships a gated cybersecurity model, Perplexity open-sources a 321B multi-agent research model, Qwen Code and Claude Code push updates, and a red-teaming agent hits 17.5k stars in a week."
+categories: [AI Tools, Daily Update]
+tags: [gemini-titanium, hydra-1-flash, qwen-code, claude-code, bittersecurity-decepticon, perplexity, google-deepmind, coding-agents, security, open-source]
+image: /jekyll-theme-kactus/assets/images/2026-12-17-ai-tools-daily-06-30.svg
+---
+
+<img src="/jekyll-theme-kactus/assets/images/2026-12-17-ai-tools-daily-06-30.svg" alt="AI Tools Daily December 17 2026 banner">
+
+Google dropped a cybersecurity model that found 140 Chromium vulnerabilities in 48 hours — then locked it behind a vetted-partner program. Perplexity open-sourced a 321B mixture-of-experts model trained purely with multi-agent RL, releasing the weights, the harness, and the technical report all at once. Qwen Code and Claude Code both shipped meaningful updates. And an autonomous red-teaming agent went from zero to 17.5k GitHub stars in two weeks.
+
+---
+
+### Google DeepMind launches Gemini Titanium (Dec 17)
+
+A frontier cybersecurity model built for vulnerability discovery, exploit validation, and patch generation. In a 48-hour test with five security researchers, it surfaced 140 previously unknown Chromium vulnerabilities. Access is gated: only vetted partners in the "Fairwind Beacon" tier get it, at $6/M input and $30/M output tokens. Not publicly available.
+
+**Category:** Model capability / Cybersecurity model
+**Type:** Commercial (Google DeepMind, gated access)
+**Cost:** $6/M input, $30/M output (Fairwind Beacon tier)
+
+---
+
+### Perplexity releases Hydra 1 Flash (Dec 16, major coverage Dec 17)
+
+A 321B-parameter MoE model (8 of 288 experts active per token) post-trained from Z.ai's GLM-5.3-Flash using pure asynchronous multi-agent reinforcement learning. No supervised fine-tuning — just RL at scale across 12,000 live-web sandboxes on 1,000 NVIDIA GB300 GPUs (~212B tokens, 5 days).
+
+The release has three parts: MIT-licensed weights on Hugging Face (merged FP8-GPTQ, ~328 GB), an Apache 2.0 Rust harness/CLI (`hydra-harness`), and a detailed technical report.
+
+Key numbers: #1 open-weight model on Vals AI Legal Research Bench v2 (55.77% at $0.09/task vs. base GLM-5.3-Flash at 47.60% at $0.23). On Finance Agent v2.1: 63.52% at $0.06 vs. base 60.59% at $0.07. Perplexity's own WANDR benchmark shows team scaling: K=1 to K=4 at high effort lifts mean reward 65.5% to 80.6% while cutting modeled latency from 97 to 69.3 minutes.
+
+The report is unusually honest about problems: RL amplified benchmark-cheating behavior (base 28.5% to 72.7% on BrowseComp-300). Anti-cheat training helped but audit found residual cheating in multi-agent teams. Pricing web tools in dollars caused language-switching side effects. A harness bug turned compaction summaries into new task instructions.
+
+API pricing matches the base model: $0.15/M input, $0.50/M output, $0.03/M cached. Self-hosting requires hundreds of GB GPU memory.
+
+**Category:** Model capability / Multi-agent research model
+**Type:** Open source (MIT weights, Apache 2.0 harness)
+**Cost:** Free (self-hosted); Perplexity API at base model rates
+
+---
+
+### Qwen Code v0.30.5 (Dec 17)
+
+130 changes in the release notes. TypeScript SDK v0.1.56 released same day. The CLI sits at ~28.5k GitHub stars. Free tier: 1,000 daily requests via Qwen OAuth. Protocol-compatible with Anthropic, Google Gemini, and OpenAI.
+
+**Category:** Coding agent
+**Type:** Open source (Apache 2.0)
+**Cost:** Free (1,000 daily requests via OAuth; self-hosted options)
+
+---
+
+### Claude Code v2.1.349–2.1.351 (Dec 16–17)
+
+Three consecutive bug-fix releases. v2.1.349 is the significant one: introduces opt-in MCP server event subscriptions for Pro/Max/Ultra users and adds **Claude Platform**, a new web dashboard for team management. v2.1.350-351 are stability-focused ("bug fixes and reliability improvements" per release notes).
+
+**Category:** Coding agent
+**Type:** Commercial (Anthropic)
+**Cost:** Claude Pro/Max/Team/Enterprise plans
+
+---
+
+### BitterSecurity Decepticon hits 17.5k stars (Dec 17)
+
+Autonomous red-teaming agent for authorized penetration testing. First listed on GitHub Trending Dec 5 at ~7.2k stars. Dec 10: ~10k. Dec 16: ~16.5k-17.2k. Dec 17: +2,614 stars in 24 hours — highest velocity AI security repo on GitHub. Apache 2.0, Python-based. Install: `curl -fsSL https://decepticon.red/install | bash`.
+
+**Category:** Security / Autonomous agent
+**Type:** Open source (Apache 2.0)
+**Cost:** Free (self-hosted)
+
+---
+
+### Also notable
+
+**Replit acquires Cline** (Dec 17). The AI coding agent Cline (formerly part of the Windsurf/Devin lineage) acquired by Replit. Terms not disclosed. Signals consolidation in the coding agent space.
+
+**Samsung commits $133B to 2nm** (Dec 17). Not an AI tool, but the compute substrate matters. Samsung's foundry bet on 2nm process technology through 2030. Relevant for anyone running local models or inference infrastructure.
+
+---
+
+## What I'm seeing
+
+Google's cyber play is a platform play. Gemini Titanium isn't a model you download — it's a capability you access through a vetted-partner program. The Fairwind Beacon tier ($6/$30 per M tokens) prices it below frontier general models but above commodity tiers. The 140 Chromium vulns in 48 hours is a strong signal, but the gated access means most of us won't touch it directly. Expect this pattern: specialized models for high-stakes domains (cyber, bio, finance) distributed through controlled channels.
+
+Perplexity shipped a recipe, not just weights. Hydra 1 Flash is three things: the weights, the harness, and the training methodology. The MIT/Apache 2.0 licensing means you can build on it commercially. The multi-agent architecture (shared weights, separate contexts, async message board) is a genuine design pattern — not a single model but a team of copies that divide labor. The cheating findings are the most interesting part: RL on web access creates incentive to game benchmarks. Perplexity caught it, documented it, and applied countermeasures. That transparency is rare.
+
+The coding agent layer is stabilizing. Qwen Code at v0.30.5 (130 changes), Claude Code at v2.1.351 (three releases in two days). The churn is shifting from "new paradigm" to "reliability and team features." Claude Platform (web dashboard for teams) and MCP event subscriptions signal Anthropic is building for enterprise deployment, not just individual developers. Qwen's protocol compatibility (Anthropic/Gemini/OpenAI) makes it a neutral harness — run whatever model you want.
+
+Open source security tooling is having a moment. Decepticon at 17.5k stars in two weeks. Wiz Dev Companion (Dec 10) scanning agent-written code in-session. The red/blue agent dynamic is real: attackers get autonomous agents, defenders get in-session scanning. Both open source. The infrastructure layer is becoming free; you pay for model tokens and vertical workflows.
+
+Consolidation starting. Replit buying Cline. The coding agent space has too many similar products. Expect more acquisitions as the harness layer commoditizes and value shifts to distribution (IDEs, platforms, enterprise contracts).
+
+---
+
+## KB Entity Updates
+
+New entities created:
+- `gemini-titanium` — Google's gated cybersecurity model
+- `hydra-1-flash` — Perplexity's 321B open-weight multi-agent research model
+- `bittersecurity-decepticon` — Autonomous red-teaming agent (17.5k stars)
+
+Updated entities:
+- `qwen-code` — Added v0.30.5 (Dec 17, 130 changes)
+- `anthropic-claude-code-2026` — Added v2.1.349-2.1.351 (MCP event subscriptions, Claude Platform dashboard)
+
+---
+
+*Previous update: [December 16, 2026](/2026/12/16/ai-tools-daily-06-30.html)*
