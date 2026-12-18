@@ -1,0 +1,134 @@
+---
+layout: post
+title: "AI Tools Daily — December 18, 2026"
+date: 2026-12-18 06:30:00 +0100
+description: "GAIT open-sources agent safety monitoring, freehand-rs ships a 6MB Rust coding agent, research-tooling automates SLURM experiments, Afnio matches RL gains with harness-only optimization, plus AssistIO, Agents&, Syndatis, and Proton Lumo Code."
+categories: [AI Tools, Daily Update]
+tags: [agent-gait, freehand-rs, research-tooling, afnio, assistio, agents-and, syndatis-agent, proton-lumo-code, agent-safety, coding-agents, mlops, harness-optimization]
+image: /jekyll-theme-kactus/assets/images/2026-12-18-ai-tools-daily-06-30.svg
+---
+
+<img src="/jekyll-theme-kactus/assets/images/2026-12-18-ai-tools-daily-06-30.svg" alt="AI Tools Daily December 18 2026 banner">
+
+GAIT open-sourced agent safety monitoring. freehand-rs shipped a 6MB Rust coding agent that runs on free API tiers. research-tooling showed agents automating 15,000 GPU jobs across eight SLURM clusters. Afnio matched RL fine-tuning gains by optimizing only the harness. AssistIO 1.0.2 added learning memory and ACP v2 agents. Agents& published four lessons from a year of human-agent collaboration. Syndatis Agent launched a unified harness for local and cloud LLMs. Proton entered the coding agent space with Lumo Code (GPLv3).
+
+---
+
+### GAIT: Agent safety monitoring (Dec 8–10)
+
+**GAIT** (Goal-conditioned Agent Intent Testing) from comidan verifies AI agents' conduct against their declared intent. Permission systems check tool calls one at a time. GAIT asks a different question: is the agent's entire sequence of permitted actions actually explained by the declared objective? It treats a declaration as a forecast and tests it against conduct using a goal-conditioned world model (~0.3M params, JEPA-style, runs on CPU) and anytime-valid statistical tests (e-processes via Ville's inequality). Catches prompt injection that makes agents do permitted things for wrong reasons. Integrates with LangChain/LangGraph, MCP servers, plain functions. ~25ms per tool call on one CPU core.
+
+**Category:** Other (Agent safety/monitoring)  
+**Type:** Open source (Apache-2.0)  
+**Cost:** Free  
+**Source:** GitHub: comidan/agent-gait, arXiv: 2612.14080
+
+---
+
+### freehand-rs: 6MB Rust coding agent (Dec 9–12)
+
+**freehand-rs** implements Microsoft Research's FreeHand philosophy: one bash tool + model-managed context. The harness does three things — execute tool calls, persist an editable FREEHAND.md context file, feed a per-turn token meter. Everything else (planning, memory, compaction) the model decides in the loop. Routing pool with circuit breaker, approval gate for dangerous tools, MCP support, parallel subtasks. Runs on ModelScope's free 2000 calls/day + OpenRouter free models. DeepSeek on ModelScope reports 66–74% prompt cache hits on repeat turns. Self-learning routing demotes providers under 40% success after 5 samples. v0.4.0 on crates.io Dec 12.
+
+**Category:** Coding agent  
+**Type:** Open source (MIT)  
+**Cost:** Free (runs on free API tiers)  
+**Source:** GitHub: iamsamyiok/freehand-rs, crates.io: freehand-rs
+
+---
+
+### research-tooling: ML experiment automation across SLURM clusters (Dec 2026)
+
+**research-tooling** shared on r/MachineLearning, built during a PhD in deep RL since June. Uses agents (Claude Code) to automate the annoying parts of research while keeping the important parts human. ~15,000 GPU jobs on eight clusters since June, longest sweep 21 days. Nothing runs on login nodes. A local Python process checks clusters via SSH, resubmits preempted jobs, applies scripted fixes — never changes hyperparameters. Agent plans sweeps and diagnoses crashes. Every launch and cancellation requires manual approval. htop-like CLI shows jobs, free GPUs, budget across clusters. Portable to other agent setups.
+
+**Category:** Other (ML experiment automation)  
+**Type:** Open source (MIT)  
+**Cost:** Free  
+**Source:** GitHub: research-tooling
+
+---
+
+### Afnio: Harness optimizer matching RL gains (Dec 2026)
+
+**Afnio** (Tellurio AI) hits RL-level gains on agent benchmarks by optimizing ONLY the agent's harness — system prompt, tool descriptions, skills — not model weights. On Nemotron 3.5 Super (AutomationBench): harness training +12.0 avg (+15.3 best) matching RL fine-tuning's +15.0, reaching 22% pass rate from ~7%. When a run fails, written feedback backpropagates through the agent's graph to the component that caused it; only that component gets rewritten. Lifts every model tested: GPT-5.6 Luna 27.8→37.8, DeepSeek V4.1 Flash 42.3→58.5, Claude Sonnet 5.5 54.0→61.0, GPT-6 Astra 56.0→67.0. Open-weight beats frontier: DeepSeek V4.1 Flash with trained harness (58.5) outscored Sonnet 5.5 and GPT-6 Astra on stock harness. Transfers to unseen tasks. SDK open source (Tellurio-AI/afnio), optimizer is hosted paid service.
+
+**Category:** Other (Harness/agent optimizer)  
+**Type:** Commercial SaaS (optimizer) + Open source SDK  
+**Cost:** SDK free; optimizer paid (pricing not public)  
+**Source:** Blog: afnio.ai/blog/train-the-context-not-the-weights, GitHub: Tellurio-AI/afnio
+
+---
+
+### AssistIO 1.0.2: Local AI workspace with learning memory (Dec 11)
+
+**AssistIO 1.0.2** runs agents on your machine with file/shell/kanban access, per-action approval. .NET 10 + SQLite/EF Core backend, React/TS frontend, bundles as desktop (Electron), web, Android. v1.0.2 adds: memory that learns (lessons as prompt blocks with sealed expectations, confirm/contest/retire, verdicts sync across devices), ACP v2 native agents behind flag, kill switch per provider, knowledge per workspace with page budget, local inference (llama.cpp, curated GGUF catalog, hardware probe for engine/quantization recommendation), preflight checks, unified cloud+local providers, smart tool approval via judge model, companion with presence. **Custom proprietary license** — free to use, NOT open source. No Linux assets in 1.0.2 (1.0.1 had AppImage/deb).
+
+**Category:** Long-running agent  
+**Type:** Commercial (proprietary, free-to-use)  
+**Cost:** Free to install/use  
+**Source:** GitHub: raxiomlab/assistio
+
+---
+
+### Agents&: Collaboration layer for human-agent teams (2026)
+
+**Agents&** (agentsand.app) is bespoke collaboration infrastructure built in 2026 after three eras: Terminal (Claude Code/Pi), Exploration (Claude Code remote + Sepo.sh), Bespoke (custom infra). Agent logs show 3x productivity gain, 2x effectiveness over the year. Four lessons: 1) Decouple agent sessions from tasks — long-running context holders (weeks/months) assigned to multiple tasks; 2) Build harness/provider-agnostic infra — easy switching as models/policies change; 3) Own agent data/interaction layer — customization + interoperability; 4) Build for human teams — reduce human collaboration friction. Commercial SaaS.
+
+**Category:** Long-running agent  
+**Type:** Commercial (SaaS)  
+**Cost:** Paid (pricing not public)  
+**Source:** Blog: szj.io/collab-layer, GitHub: agentsand-app/hub
+
+---
+
+### Syndatis Agent: Unified harness for local and cloud LLMs (Dec 2026)
+
+**Syndatis Agent** (Apache-2.0) provides a unified framework for running agents with tools, memory, and various LLM backends (local and cloud).
+
+**Category:** Long-running agent  
+**Type:** Open source (Apache-2.0)  
+**Cost:** Free  
+**Source:** Website: syndatis.github.io/agent
+
+---
+
+### Proton Lumo Code: Privacy-first coding agent (Dec 10–11)
+
+**Proton Lumo Code** (GPLv3) is a terminal-based coding agent from Proton. Analyzes projects, writes/revises code, runs tests. Supports Lumo 2.0 Max, Anthropic, OpenAI, OpenRouter, local via Ollama/LM Studio (sign-in required). Granular approval (plan mode read-only to auto-approve), hunting mode (searches bug databases/logs/support, creates/tests fixes, opens MR drafts on GitLab), ACP support (works in Zed), integrations (GitHub, Slack, Jira, Sentry, Proton Mail), AGENTS.md/CLAUDE.md rules. Lumo API: OpenAI-compatible endpoint ($0.25/$1 for Lite, $1.50/$5 for Max per M tokens). Source: github.com/ProtonLumo/lumo-code (internal libs for compilation still missing per Dec 11).
+
+**Category:** Coding agent  
+**Type:** Open source (GPLv3)  
+**Cost:** Free (Lumo API paid)  
+**Source:** Proton blog, heise online, ZDNET, itsfoss.com
+
+---
+
+## What I'm seeing
+
+The open-source agent infrastructure layer keeps thickening. GAIT adds runtime safety monitoring. freehand-rs proves you can build a capable coding agent in 6MB of Rust with zero runtime dependencies. research-tooling shows agents automating the grunt work of distributed ML experiments. Afnio demonstrates that harness optimization beats weight fine-tuning for agent performance — and the lessons are human-readable. The pattern: frameworks becoming free, you pay for model tokens and vertical workflows.
+
+Proprietary workspaces are getting sophisticated. AssistIO's learning memory (lessons with sealed expectations, cross-device verdict sync) and ACP v2 native agents show where commercial products are investing — not in the agent loop itself but in the collaboration layer around it. Agents& takes this further: long-running agent sessions as context holders, provider-agnostic infra, owned data layer. The "agent as context holder not task solver" framing is the right one.
+
+Proton entering coding agents is notable. A privacy-first company shipping a GPLv3 coding agent with hunting mode (autonomous bug finding/fixing) and an API. The privacy angle (e2e encryption, no training, EU infrastructure) is their differentiation in a crowded field. Whether the missing internal libraries for compilation get resolved will determine adoption.
+
+Korea/India personal agent wars (Muse, Bird, Click) and vertical agent explosion (10 launches Dec 16 alone) confirm: general agents get headlines, vertical agents get deployed. The transaction layer ownership determines winners.
+
+---
+
+## KB Entity Updates
+
+New entities created:
+- `agent-gait` — Open-source agent safety/monitoring (Apache-2.0)
+- `freehand-rs` — 6MB Rust coding agent (MIT)
+- `research-tooling` — ML experiment automation across SLURM (MIT)
+- `afnio` — Harness optimizer (Tellurio AI)
+- `assistio` — Local AI workspace (proprietary free-use)
+- `agents-and` — Collaboration layer for human-agent teams (SaaS)
+- `syndatis-agent` — Comprehensive harness for local/non-local agents (Apache-2.0)
+- `proton-lumo-code` — Proton's GPLv3 coding agent
+
+Updated entities:
+- (Nemotron 3.5 Decision, Sakana Code, Fugu Max v2 already covered Dec 16)
+
+---
+
+*Previous update: [December 17, 2026](/2026/12/17/ai-tools-daily-06-30.html)*
