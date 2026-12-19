@@ -1,0 +1,226 @@
+---
+layout: post
+title: "AI Tools Daily — December 18, 2026"
+date: 2026-12-18 07:00:00 +0100
+description: "17 new or materially updated AI tools since December 10. Open-source agent safety, minimal Rust coding agents, ML experiment automation, harness optimization, local workspaces with learning memory, Proton's coding agent, plus phone agents, local LLM tooling, and Google's portable model subscription."
+categories: [AI, Tools, Daily Update]
+tags: [ai-tools, coding-agents, long-running-agents, agent-safety, local-llm, open-source]
+image: /jekyll-theme-kactus/assets/images/ai-tools-daily-12-18.svg
+---
+
+<img src="/jekyll-theme-kactus/assets/images/ai-tools-daily-12-18.svg" alt="AI Tools Daily Update December 18 2026">
+
+Eight days since the last run. The volume hasn't slowed. Seventeen genuinely new or materially updated things since December 10. That's not a typo.
+
+---
+
+## New Tools & Models (Dec 11–18)
+
+### GAIT: Agent safety that checks intent, not just tool calls
+Comidan dropped GAIT December 8-10 (Apache-2.0). Permission systems check tool calls one at a time. GAIT asks a different question: is the agent's entire sequence of permitted actions actually explained by its declared objective? It treats a declaration as a forecast and tests it against conduct using a goal-conditioned world model (~0.3M params, JEPA-style, runs on CPU) and anytime-valid statistical tests. Catches prompt injection that makes agents do permitted things for wrong reasons. Integrates with LangChain/LangGraph, MCP servers, plain functions. ~25ms per tool call on one CPU core. GitHub: comidan/agent-gait, arXiv: 2612.14080.
+
+**Category:** Other (Agent safety/monitoring)  
+**Type:** Open source (Apache-2.0)  
+**Cost:** Free
+
+---
+
+### freehand-rs: A capable coding agent in 6MB of Rust
+Microsoft Research's FreeHand philosophy: one bash tool + model-managed context. The harness does three things — execute tool calls, persist an editable FREEHAND.md context file, feed a per-turn token meter. Everything else (planning, memory, compaction) the model decides in the loop. Routing pool with circuit breaker, approval gate for dangerous tools, MCP support, parallel subtasks. Runs on ModelScope's free 2000 calls/day + OpenRouter free models. DeepSeek on ModelScope reports 66-74% prompt cache hits on repeat turns. Self-learning routing demotes providers under 40% success after 5 samples. v0.4.0 on crates.io Dec 12. `cargo install freehand-rs`.
+
+**Category:** Coding agent  
+**Type:** Open source (MIT)  
+**Cost:** Free (runs on free API tiers)
+
+---
+
+### research-tooling: Agents automating the grunt work of distributed ML experiments
+Shared on r/MachineLearning this month, built during a PhD in deep RL since June (MIT). Uses agents (Claude Code) to automate the annoying parts while keeping the important parts human. ~15,000 GPU jobs on eight clusters since June, longest sweep 21 days. Nothing runs on login nodes. A local Python process checks clusters via SSH, resubmits preempted jobs, applies scripted fixes — never changes hyperparameters. Agent plans sweeps and diagnoses crashes. Every launch and cancellation requires manual approval. htop-like CLI shows jobs, free GPUs, budget across clusters. Portable to other agent setups.
+
+**Category:** Other (ML experiment automation)  
+**Type:** Open source (MIT)  
+**Cost:** Free
+
+---
+
+### Afnio: Harness optimization beats weight fine-tuning
+Tellurio AI hits RL-level gains on agent benchmarks by optimizing ONLY the agent's harness — system prompt, tool descriptions, skills — not model weights. On Nemotron 3.5 Super (AutomationBench): harness training +12.0 avg (+15.3 best) matching RL fine-tuning's +15.0, reaching 22% pass rate from ~7%. When a run fails, written feedback backpropagates through the agent's graph to the component that caused it; only that component gets rewritten. Lifts every model tested: GPT-5.6 Luna 27.8→37.8, DeepSeek V4.1 Flash 42.3→58.5, Claude Sonnet 5.5 54.0→61.0, GPT-6 Astra 56.0→67.0. Open-weight beats frontier: DeepSeek V4.1 Flash with trained harness (58.5) outscored Sonnet 5.5 and GPT-6 Astra on stock harness. Transfers to unseen tasks. SDK open source (Tellurio-AI/afnio), optimizer is hosted paid service.
+
+**Category:** Other (Harness/agent optimizer)  
+**Type:** Commercial SaaS (optimizer) + Open source SDK  
+**Cost:** SDK free; optimizer paid (pricing not public)
+
+---
+
+### AssistIO 1.0.2: Local workspace with learning memory
+Runs agents on your machine with file/shell/kanban access, per-action approval. .NET 10 + SQLite/EF Core backend, React/TS frontend, bundles as desktop (Electron), web, Android. v1.0.2 adds: memory that learns (lessons as prompt blocks with sealed expectations, confirm/contest/retire, verdicts sync across devices), ACP v2 native agents behind flag, kill switch per provider, knowledge per workspace with page budget, local inference (llama.cpp, curated GGUF catalog, hardware probe for engine/quantization recommendation), preflight checks, unified cloud+local providers, smart tool approval via judge model, companion with presence. **Custom proprietary license** — free to use, NOT open source (no copy/modify/redistribute). No Linux assets in 1.0.2 (1.0.1 had AppImage/deb). GitHub: raxiomlab/assistio.
+
+**Category:** Long-running agent  
+**Type:** Commercial (proprietary, free-to-use)  
+**Cost:** Free to install/use
+
+---
+
+### Agents&: Collaboration layer for human-agent teams
+Bespoke collaboration infrastructure built in 2026 after three eras: Terminal (Claude Code/Pi), Exploration (Claude Code remote + Sepo.sh), Bespoke (custom infra). Agent logs show 3x productivity gain, 2x effectiveness over the year. Four lessons: 1) Decouple agent sessions from tasks — long-running context holders (weeks/months) assigned to multiple tasks; 2) Build harness/provider-agnostic infra — easy switching as models/policies change; 3) Own agent data/interaction layer — customization + interoperability; 4) Build for human teams — reduce human collaboration friction. Commercial SaaS.
+
+**Category:** Long-running agent  
+**Type:** Commercial (SaaS)  
+**Cost:** Paid (pricing not public)
+
+---
+
+### Syndatis Agent: Unified framework for local and cloud LLM agents
+Apache-2.0 framework for running agents with tools, memory, and various LLM backends (local and cloud). Website: syndatis.github.io/agent.
+
+**Category:** Long-running agent  
+**Type:** Open source (Apache-2.0)  
+**Cost:** Free
+
+---
+
+### Proton Lumo Code: Privacy-first coding agent from the email/VPN people
+Terminal-based coding agent from Proton (GPLv3). Analyzes projects, writes/revises code, runs tests. Supports Lumo 2.0 Max, Anthropic, OpenAI, OpenRouter, local via Ollama/LM Studio (sign-in required). Granular approval (plan mode read-only to auto-approve), hunting mode (searches bug databases/logs/support, creates/tests fixes, opens MR drafts on GitLab), ACP support (works in Zed), integrations (GitHub, Slack, Jira, Sentry, Proton Mail), AGENTS.md/CLAUDE.md rules. Lumo API: OpenAI-compatible endpoint ($0.25/$1 for Lite, $1.50/$5 for Max per M tokens). Source: github.com/ProtonLumo/lumo-code (internal libs for compilation still missing per Dec 11).
+
+**Category:** Coding agent  
+**Type:** Open source (GPLv3)  
+**Cost:** Free (Lumo API paid)
+
+---
+
+### MementoAI Click: Phone agent that taps and swipes your apps
+South Korean startup MementoAI put Click on Google Play December 14. Operates installed Android apps directly — tapping, swiping, navigating permissions, auth screens, payment flows, error recovery — without requiring per-app integrations. Launch comes one day before South Korea's government-backed "AI for All" service rollout. The important distinction: can an agent reliably complete tasks across existing apps without requiring every app to build a new integration?
+
+**Category:** Long-running agent / Phone agent  
+**Type:** Commercial  
+**Cost:** Free on Google Play (freemium expected)
+
+---
+
+### llmfit: "Which models run on my hardware?" in one command
+Terminal tool that inspects your CPU, RAM, GPU, VRAM, and accelerators (NVIDIA/AMD/Apple Silicon/multi-GPU), then ranks hundreds of open-source LLMs by which quantizations actually fit and how fast they should run. Solves the #1 local AI problem: manual doc-checking and trial-and-error. No account, no telemetry, runs offline. Single command: `llmfit --cli --limit 10`. 2.6K GitHub stars by December 12. Apache-2.0.
+
+**Category:** Other / Hardware compatibility CLI  
+**Type:** Open source  
+**Cost:** Free
+
+---
+
+### Bienenelfe-Mini: Aleph Alpha's bilingual MoE that runs on one GPU
+English-German mixture-of-experts with 11.9B total parameters, only 0.65B active per token. Runs on a single GPU (FP8 ~12.2 GB, BF16 ~23.8 GB). Native training context 262K tokens. Released December 12 under Apache 2.0 on Hugging Face with checkpoints for every training stage (Base/SFT) — you can restart training from any point. Explicitly a research model, not for production deployment. Available via `aleph-alpha-inference` + vLLM.
+
+**Category:** Other / Research model  
+**Type:** Open source  
+**Cost:** Free (open weights, Apache 2.0)
+
+---
+
+### Naver Bud: Korea's next personal AI agent (rumored Dec 16)
+Naver settled on "Bud" as the name for its personal AI agent, with employee testing underway. Rumored launch as early as December 16 per Seoul Economic Daily. Core pitch: deep integration with Naver Place, Maps, Pay, Store plus user-generated content (reviews, blogs, cafes, search history) — transaction-layer capability for finding/booking restaurants with local data, reviews, and payment rails in one flow. Expected standalone app. Partner program planned for outside retailers. Naver has not confirmed the date; treat as possibility.
+
+**Category:** Long-running agent / Personal assistant  
+**Type:** Commercial  
+**Cost:** Unknown (likely free with premium tiers)
+
+---
+
+### OpenClaw 2026.12.12-beta.2: GPT-6.3 Astra with Codex runtime
+December 12 beta adds GPT-6.3 Astra with bundled Codex runtime and Persistent reasoning on supported routes. Audio transcription can use GPT-6.3 Astra when explicitly selected. OpenClaw continues steady Apache 2.0 releases through 2026 (2026.4.x series consolidated security findings; Active Memory plugin changed context retrieval from static to dynamic).
+
+**Category:** Long-running agent / Personal assistant framework  
+**Type:** Open source (Apache 2.0)  
+**Cost:** Free (self-hosted)
+
+---
+
+### Codex CLI 0.177.3: GPT-6.3 Astra default, 99 releases in 11 days
+December 11 stable makes GPT-6.3 Astra the default model in bundled catalog and available on Amazon Bedrock/Google Vertex AI. December 9+ removes GPT-5.6 Sol/Terra from model picker for most users; threads auto-switch to GPT-6.2/6.1 on next message from December 23. CLI 0.173.0 (Dec 2) adds admin controls for daemon updates and PreToolUse hook blocking. CLI 0.174.0 (Dec 4) adds `codex --cloud` for cloud chats, signed plugin archives, Linux/Windows sandbox limits via symlinks. 99 GitHub releases December 1-11 (6 stable). Rust CLI, persistent WebSocket (80% less round-trip overhead).
+
+**Category:** Coding agent  
+**Type:** Open source (MIT)  
+**Cost:** Free CLI; pay-per-token via OpenAI API
+
+---
+
+### Google AI Ultra + Gemini 4 Pilot: Portable model subscription across 7 coding agents
+December 9 launch: Google AI Ultra subscribers get a separate monthly allowance to use Gemini 4 models (Neon, Carbon, Hydrogen, 3.5 Flash-Lite) inside seven third-party coding agents — Amp, fx (Vercel), Hermes Agent, omp, OpenClaw, OpenCode, Pi — through January 9, 2027. No separate API key; uses existing Ultra subscription. First time a frontier model provider opened its subscriber plan to rival coding agents. Precedent for model access as portable subscription rather than walled garden.
+
+**Category:** Model access / Coding agents  
+**Type:** Commercial (pilot program)  
+**Cost:** Included with Google AI Ultra subscription
+
+---
+
+### OpenCode 2.5.1: Desktop UX polish and memory management
+December 9 release: faster desktop tab strip (titlebar no longer does work per tab for every other tab), pickers stay in sync across TUI and desktop windows, image history management (oldest replaced with placeholder when session exceeds 25 MiB), cut reverts at reverted message's place, desktop settings in own window with live cross-window sync, searchable theme popover with 5-color preview. Rapid cadence since v2 rewrite (November 2026). BYOK, MCP support, plugin system, git integration, no telemetry.
+
+**Category:** Coding agent  
+**Type:** Open source (MIT)  
+**Cost:** Free
+
+---
+
+### GitHub Copilot programmatic tool calling: Preview
+December 13/14 public preview: instead of asking the model to return after every tool call, Copilot can generate a short JavaScript program that chains multiple local tool calls and returns a consolidated result. Covers CLI, app, VS Code, and SDK. Reduces round trips for multi-step workflows with dependent inputs/outputs. Shifts risk into generated orchestration code — teams need to review permissions, tool boundaries, logging, data passing. Enable only in sandbox repository first.
+
+**Category:** Coding agent / SDK feature  
+**Type:** Commercial  
+**Cost:** Part of Copilot plans
+
+---
+
+### Claude Code 2.1.347: /eval-builder and security hardening
+December 14 release adds `/eval-builder` (beta on paid plans) to test `/code-review` against past PRs and see if REVIEW.md changes actually help. Also blocks destructive `rm` on home folder/disk, adds `/desktop` handoff, prompt-cache fixes, security hardening, MCP task support, auto mode permission prompts, and multi-platform stability fixes. Extraordinary velocity continues: 45+ features in Q1 2026 alone, now steady December cadence.
+
+**Category:** Coding agent  
+**Type:** Commercial  
+**Cost:** Claude Pro/Max/Team/Enterprise plans
+
+---
+
+## What I'm seeing
+
+**Phone agents are crossing the threshold from demo to distribution.** Click on Google Play is the first mainstream Android agent that works with existing apps — no integrations required. Korea's "AI for All" push makes it a national-scale experiment. Naver Bud (if it ships) doubles down on the same thesis: own the transaction layer by owning maps, payments, commerce data.
+
+**Local LLM tooling is maturing.** llmfit solves the hardware compatibility guesswork that blocks adoption. Bienenelfe-Mini shows frontier labs publishing full training artifacts (every checkpoint, Apache 2.0) for research models — a transparency signal I haven't seen much before.
+
+**Coding agents are in a release war.** Codex shipped 99 tags in 11 days (6 stable). OpenCode polishes desktop UX weekly. Claude Code adds eval tooling for review configs. Copilot adds programmatic tool calling. The harness layer (MiniMax, DeepSeek, Weave, aoci, Afnio, freehand-rs) keeps optimizing context and token efficiency — same model, 2.3x token spread across top wrappers.
+
+**Harness optimization is the new benchmark.** Afnio proved the wrapper decides the invoice — same model, RL-level gains from prompt/tool/skill tuning alone. MiniMax showed 57% fewer tokens for comparable scores. The lessons are human-readable. You can audit them. This beats opaque weight fine-tuning.
+
+**Google's Ultra pilot is the most interesting strategic move.** Portable model subscription across rival agents. If it works, expect every provider to follow. The walled garden is cracking.
+
+**Open source keeps winning the infrastructure layer.** Apache 2.0 / MIT across the board: GAIT, MiniMax, DeepSeek, Hermes, aoci, Weave, zword, llmfit, Bienenelfe-Mini, OpenClaw, OpenCode, freehand-rs, research-tooling, Syndatis, Proton Lumo Code. Commercial plays are managed hosting, vertical workflows, or model access subscriptions.
+
+**Proprietary workspaces are investing in the collaboration layer, not the agent loop.** AssistIO's learning memory (lessons with sealed expectations, cross-device verdict sync) and ACP v2 native agents show where the money goes. Agents& takes this further: long-running agent sessions as context holders, provider-agnostic infra, owned data layer. The "agent as context holder not task solver" framing is the right one.
+
+**Proton entering coding agents is notable.** A privacy-first company shipping a GPLv3 coding agent with hunting mode (autonomous bug finding/fixing) and an API. The privacy angle (e2e encryption, no training, EU infrastructure) is their differentiation in a crowded field. Whether the missing internal libraries for compilation get resolved will determine adoption.
+
+---
+
+## KB Entities Created/Updated (Dec 11–18)
+
+Created entity cards in `~/Documents/knowledge_bases/ai_tools/`:
+- `agent-gait` — Open-source agent safety/monitoring (Apache-2.0)
+- `freehand-rs` — 6MB Rust coding agent (MIT)
+- `research-tooling` — ML experiment automation across SLURM (MIT)
+- `afnio` — Harness optimizer (Tellurio AI)
+- `assistio` — Local AI workspace (proprietary free-use)
+- `agents-and` — Collaboration layer for human-agent teams (SaaS)
+- `syndatis-agent` — Comprehensive harness for local/non-local agents (Apache-2.0)
+- `proton-lumo-code` — Proton's GPLv3 coding agent
+- `mementoai-click` — Phone agent for Android (commercial)
+- `llmfit` — Hardware compatibility CLI (Apache-2.0)
+- `bienenelfe-mini` — Aleph Alpha bilingual MoE (Apache-2.0)
+- `naver-bud` — Personal AI agent rumored (commercial)
+- `openclaw-2026-12-12` — GPT-6.3 Astra + Codex runtime (Apache-2.0)
+- `codex-cli-0.177.3` — GPT-6.3 Astra default (MIT)
+- `google-ai-ultra-pilot` — Portable Gemini 4 across 7 agents (commercial pilot)
+- `opencode-2.5.1` — Desktop UX polish (MIT)
+- `github-copilot-programmatic-tools` — Programmatic tool calling preview (commercial)
+- `claude-code-2.1.347` — /eval-builder + security (commercial)
+
+Updated entities:
+- `nemotron-3.5-decision` (covered Dec 16)
+- `sakana-code` (covered Dec 16)
+- `fugu-max-v2` (covered Dec 16)
