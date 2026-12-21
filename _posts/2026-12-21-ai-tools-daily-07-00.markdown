@@ -1,0 +1,55 @@
+---
+layout: post
+title: "AI Tools Daily — December 21, 2026"
+date: 2026-12-21 07:00:00 +0100
+description: "The latest AI tool changes: Claude Code opens up MCP skills, Codex moves GPT-6.3 Astra into its default path, and Copilot lands inside Xcode."
+categories: [AI, Tools, Daily Update]
+tags: [ai-tools, coding-agents, long-running-agents, open-source, commercial]
+image: /jekyll-theme-kactus/assets/images/ai-tools-daily-12-21.svg
+---
+
+<img src="/jekyll-theme-kactus/assets/images/ai-tools-daily-12-21.svg" alt="AI Tools Daily Update December 21 2026">
+
+The feed was quieter than last week's, but three changes are worth keeping. Two are releases from tools that people already use every day. The third puts Copilot in a place Mac developers already spend their time.
+
+## Claude Code 2.1.353
+
+Anthropic's December 18 release makes skills from MCP servers generally available. That matters more than the terminal polish in the same update: an MCP server can now expose reusable skills directly to Claude Code instead of making every team build its own wrapper.
+
+The release also adds `earlier_results` to `claude -p --output-format json` when background work starts another turn. That is a small but useful change for scripts that need to reconstruct what happened. `claude doctor` now reports Claude in Chrome policy settings, and the fullscreen terminal UI gets image thumbnails and link tooltips.
+
+**Category:** Coding agent  
+**Type:** Commercial  
+**Cost:** Claude Pro, Max, Team, or Enterprise plan; limits depend on the plan
+
+[Release notes](https://github.com/anthropics/claude-code/releases/tag/v2.1.353)
+
+## Codex CLI 0.177.4
+
+OpenAI's Rust CLI continues its absurdly fast December release pace. Version 0.177.4 follows the 0.177.3 change that made GPT-6.3 Astra the default model in the bundled catalog and made that route available through Amazon Bedrock and Google Vertex AI.
+
+The useful bit is not the version number. It is the widening of the deployment choices. You can run the CLI, use OpenAI's API, or send the model through a cloud provider your organization already has a contract with. That makes Codex less of a single-vendor desktop tool and more of a thin client around several backends.
+
+**Category:** Coding agent  
+**Type:** Open source, MIT  
+**Cost:** Free CLI; inference is billed by the chosen provider
+
+[0.177.4 release](https://github.com/openai/codex/releases/tag/rust-v0.177.4) · [0.177.3 model change](https://github.com/openai/codex/releases/tag/rust-v0.177.3)
+
+## GitHub Copilot inside Xcode
+
+GitHub Copilot is now available in Xcode's built-in coding assistant. This is not a new coding agent, but it removes a bit of friction for developers who were bouncing between Xcode and a separate Copilot surface. GitHub's changelog also lists agent mode and MCP support for Copilot in Xcode as public-preview work.
+
+The practical question is whether the native integration feels better than the existing extension-and-chat setup. The feature is new enough that the answer will come from daily use, not the announcement.
+
+**Category:** Coding agent  
+**Type:** Commercial/SaaS  
+**Cost:** GitHub Copilot plan; plan limits and usage rules apply
+
+[GitHub changelog](https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant/)
+
+## What I would watch
+
+Claude Code is pushing MCP from an integration detail toward a distribution mechanism for agent skills. Codex is making model and hosting choice part of the CLI itself. Copilot is going where the IDE users already are. None of these is a dramatic new category. That is probably the point: the competition is moving into the seams around the agent, where setup time and daily friction actually live.
+
+*Sources checked: Anthropic and OpenAI release pages, GitHub Changelog, Amazon Bedrock model documentation, and Reddit AI/ML discussion digests. Reddit discussion was useful for finding the releases, but vendor release notes were used for the factual claims above.*
