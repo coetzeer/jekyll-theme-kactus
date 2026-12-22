@@ -1,0 +1,100 @@
+---
+layout: post
+title: "AI Tools Daily — December 22, 2026"
+date: 2026-12-22 07:00:00 +0100
+description: "Seven new AI tools and updates: TinyFish free search/fetch, Agent Deck Mac app, Omnigent meta-harness, Grok Voice API, SuperML plugin, LoopTroop orchestrator, Kimi K2.6 13-hour coding."
+categories: [AI Tools, Daily]
+tags: [coding-agents, long-running-agents, infrastructure, voice-agents, ml-engineering, orchestration, foundation-models]
+image: /jekyll-theme-kactus/assets/images/ai-tools-daily-07-00.svg
+---
+
+<img src="/jekyll-theme-kactus/assets/images/ai-tools-daily-07-00.svg" alt="AI Tools Daily December 22 2026">
+
+## Free web search and fetch for every agent
+
+**TinyFish** just made their Search and Fetch APIs free for all AI agents. No credit card, no trial — just grab an API key. 30 requests/minute across REST, MCP server, Python/TypeScript SDKs, CLI. Returns clean ranked URLs with snippets in roughly 90% fewer tokens than traditional search. Hit top-tier task completion in OpenBenchmarks' December 2026 coding-agent evaluation. This removes a real friction point: every agent needs web context, and paying per request adds up fast.
+
+**Category:** Other (Web search/fetch infrastructure)  
+**Type:** Commercial (free tier)  
+**Cost:** Free tier (30 req/min); paid for higher volume
+
+---
+
+## Terminal session manager for coding agents gets a Mac app
+
+**Agent Deck** (asheshgoplani/agent-deck) is a Go/tmux/Bubble Tea TUI that gives you one view of every agent session — running, waiting, idle, error. Groups, fuzzy search, session forking, git worktree isolation, cost dashboard. Web UI on port 8420, CLI, optional Telegram/Slack remotes. "Conductor" mode lets one persistent agent supervise the others, auto-replying when confident and pinging your phone when not. v1.16.46 dropped Dec 20; Mac App Store app (Apple v2.4.1, Dec 16) runs a sandboxed Swift daemon — no Node.js install needed. iPhone/iPad companion pairs over local network.
+
+**Category:** Long-running agent (Session manager/monitor)  
+**Type:** Open source (MIT)  
+**Cost:** Free
+
+---
+
+## Databricks open-sources a meta-harness for multi-agent coordination
+
+**Omnigent** is Databricks' Apache-2.0 meta-harness — one coordination layer above the agents you already run (Claude Code, Codex, Pi, custom). Composes multiple agents into unified workflows, governs what they can do, shares skills/contexts/data across teams. Paired with OpenSharing (Linux Foundation) extending Delta Sharing to AI models, agent skills, volumes, enterprise data. The problem it solves: agents scattered across tabs, no shared memory, no governance.
+
+**Category:** Other (Multi-agent coordination/harness)  
+**Type:** Open source (Apache-2.0)  
+**Cost:** Free
+
+---
+
+## xAI launches Grok Voice Agent API
+
+**Grok Voice Agent API** went live Dec 5. Full-duplex speech-to-speech, sub-second latency, 25+ languages with native proficiency and dialect nuance. Automatic language detection and switching mid-conversation. Built-in reasoning for complex multi-step requests, orchestrates dozens of tools in ambiguous workflows. Real-time search across X and the web, custom tool integration. OpenAI Realtime API compatible, LiveKit plugin. $0.08/min ($4.80/hr). Powers Grok in mobile apps and Tesla vehicles (millions of users). Voice playground in the browser.
+
+**Category:** Other (Voice agent infrastructure)  
+**Type:** Commercial (xAI API)  
+**Cost:** $0.08/min ($4.80/hr)
+
+---
+
+## ML engineering plugin for coding agents
+
+**SuperML** (Leeroo AI, YC X25) gives coding agents ML-specific workflow skills and a 27k-page knowledge base (Leeroopedia) across 1000+ frameworks. Seven skills: ml-plan, ml-verify, ml-debug, ml-iterate, ml-experiment, ml-research, using-superml. Persistent `ml-expert` agent remembers your hardware, experiments, lessons across sessions. MCP tools ground answers in cited KB pages. Self-refine toolkit optimizes skills for your niche. Works with Claude Code, Cursor, Codex, OpenCode, Gemini CLI. Benchmarks: 55% → 88% success rate on 38 ML tasks (91% win rate). Apache-2.0.
+
+**Category:** Coding agent (ML engineering plugin)  
+**Type:** Open source (Apache-2.0)  
+**Cost:** Free (optional API key for faster KB access)
+
+---
+
+## Local GUI orchestrator with LLM councils and Ralph loops
+
+**LoopTroop** (looptroop-ai/LoopTroop) is a free, open-source local GUI for long-running, high-correctness AI software delivery. LLM councils: multiple models debate and align on plans before execution. Ralph loops: automated recovery that iterates until tests pass. Isolated OpenCode worktrees for parallel execution. Human-gated PR delivery. Local-first, no cloud dependency. More backends planned beyond OpenCode.
+
+**Category:** Long-running agent (Local GUI orchestrator)  
+**Type:** Open source (free)  
+**Cost:** Free
+
+---
+
+## Kimi K2.6: 13-hour continuous coding
+
+**Kimi K2.6** (Moonshot AI) maintains continuous coding for 13 hours without interruption. Built for autonomous agents running multi-hour refactoring, debugging, optimization without hand-holding. Supports agent swarms. Outperforms top global models on coding/agent benchmarks. API via Qubrid AI and other partners.
+
+**Category:** Other (Foundation model for coding/agents)  
+**Type:** Commercial (Moonshot AI / API)  
+**Cost:** API pricing via platform partners
+
+---
+
+## What I'm seeing
+
+The infrastructure layer keeps filling out. TinyFish removes the search/fetch tax. Agent Deck gives you a real dashboard for the agent fleet you're already running. Omnigent adds the coordination layer above individual agents. Grok Voice opens the voice modality with serious latency/language specs. SuperML proves that domain-specific skills plus a grounded KB beat generic agents on ML tasks. LoopTroop shows where local-first orchestration is heading: councils for planning, recovery loops for correctness, human gates for trust. Kimi K2.6 pushes the context/endurance envelope for truly long-horizon agents.
+
+The pattern: general agents get headlines, but the deployable stuff is vertical (SuperML for ML), infrastructural (TinyFish, Agent Deck, Omnigent), or modality-expanding (Grok Voice). The transaction layer — who owns the orchestration, the memory, the tool calls — is where the real differentiation lives.
+
+---
+
+## KB Entity Updates
+
+New entities created:
+- `tinyfish` — Free web search/fetch API for agents (Commercial free tier)
+- `agent-deck` — Terminal session manager for coding agents (MIT)
+- `omnigent` — Databricks meta-harness for multi-agent coordination (Apache-2.0)
+- `grok-voice-agent` — xAI voice agent API (Commercial)
+- `superml` — ML engineering plugin for coding agents (Apache-2.0)
+- `looptroop` — Local GUI orchestrator with LLM councils (Open source)
+- `kimi-k2.6` — Moonshot AI model for 13-hour continuous coding (Commercial)
