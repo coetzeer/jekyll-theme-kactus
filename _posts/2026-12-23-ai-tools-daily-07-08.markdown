@@ -1,0 +1,125 @@
+---
+layout: post
+title: "AI Tools Daily — December 23, 2026"
+date: 2026-12-23 07:08:00 +0100
+description: "NVIDIA's 3B-active coding model, Railway Express for agent sandboxes, Arena API's no-markup multi-model gateway, Ateve's agent search, Taste Labs design references, Solver's FP&A agents, Skydive on Windows, Claude 5.6, Google Antigravity mobile, Mistral Discovery, and the OpenHands acquisition."
+categories: [AI Tools, Daily]
+tags: [nemotron, railway, arena, ateve, taste-labs, solver, skydive, claude, antigravity, mistral, openhands]
+image: /jekyll-theme-kactus/assets/images/2026-12-23-ai-tools-daily-07-08.svg
+---
+
+<img src="/jekyll-theme-kactus/assets/images/2026-12-23-ai-tools-daily-07-08.svg" alt="AI Tools Daily December 23 2026 header">
+
+## NVIDIA drops Nemotron Cascade-3: 3B active params, frontier agentic coding
+
+NVIDIA released Nemotron-Labs Cascade-3 on December 18. It's a 30B MoE model that only activates 3B parameters — and it hits 85.3 on SWE-bench Verified. That's frontier agentic coding running on a 24GB consumer GPU. OpenMDW 1.1 license, weights on Hugging Face. I've been waiting for this: proof you don't need a cluster to run a serious coding agent locally.
+
+**Category:** Other (Open-weight coding model)  
+**Type:** Open source (OpenMDW 1.1)  
+**Cost:** Free
+
+---
+
+## Railway Express: give your agents their own cloud
+
+Railway launched Railway Express on December 18. Each agent gets its own ephemeral clone of your entire stack — services, databases, caches — to build and test against. Cached toolchains, browser previews, staged approvals before merge. This solves the "where do agents run safely?" problem properly. Not shared staging. Not production. A complete sandboxed copy per agent. That's infrastructure built for the agent workflow, not retrofitted CI/CD.
+
+**Category:** Other (Coding agent cloud infrastructure)  
+**Type:** Commercial (SaaS, beta)  
+**Cost:** Railway usage-based pricing
+
+---
+
+## Arena API: 40+ models, one key, no markup
+
+LM Arena opened their multi-model backend as a developer API on December 16. Single API key and prepaid balance covers Anthropic (Opus 5.5, Sonnet), OpenAI (GPT-6.3 Astra), Google (Gemini 4 Neon), DeepSeek, Moonshot, Z.ai, plus Arena's own Muse Ember. No markup — you pay exactly what providers charge. Unified usage tracking. This removes the multi-model management tax. Most gateways add 10-20%. Arena adds zero. For agent frameworks routing tasks by cost/capability, this is the plumbing we needed.
+
+**Category:** Other (Multi-model API gateway)  
+**Type:** Commercial (SaaS)  
+**Cost:** Pass-through provider pricing (no markup)
+
+---
+
+## Ateve AI: search built for agents, $5/1K searches
+
+Ateve launched December 17 on Product Hunt. Web search API designed for agent consumption, not humans. Ranked results, snippets, highlights, optional full Markdown extraction. MCP server included. $5 per 1,000 searches, 2,000 free/day. That undercuts Exa and TinyFish's paid tiers hard. The MCP server makes it plug-and-play for agent frameworks.
+
+**Category:** Other (Web search API for agents)  
+**Type:** Commercial (SaaS)  
+**Cost:** $5/1,000 searches; 2,000 free/day
+
+---
+
+## Taste Labs Design Search API: design references for agents
+
+Launched December 16. "Search the aesthetic part of the web." Agents query curated design references — websites, graphics, brand systems — in natural language. Taste Engine verifies if agent output stays on-brand. $19/month starting. #1 Product of the Day. Agents are great at code, bad at design. This gives them a design library they can actually query.
+
+**Category:** Other (Design reference search for agents)  
+**Type:** Commercial (SaaS)  
+**Cost:** Starting at $19/month
+
+---
+
+## Solver Agent Studio & Connector Studio: AI agents for FP&A
+
+Solver announced December 17, available December 18. Agent Studio builds agents for variance analysis, monthly reporting, forecasting. Connector Studio connects ERP, CRM, HRIS, cloud data no-code. Finance is a domain where accuracy and auditability actually matter. Most internal agent projects die at data integration. Solver's existing FP&A customer base gives them distribution.
+
+**Category:** Long-running agent (FP&A AI agent platform)  
+**Type:** Commercial (SaaS)  
+**Cost:** Part of Solver platform subscription
+
+---
+
+## OpenAI Skydive expands to Windows
+
+Skydive (OpenAI's computer-use agent inside ChatGPT desktop app) hit Windows 10/11 December 18. Was Mac-only. Computer-use agent — clicks, types, navigates any desktop app. Holiday promo: Plus and Business Standard get 60 min/week free through January 2. Europe Business access too. Computer-use is the next modality after coding agents. They operate any software, not just IDEs. Security/privacy concerns remain (screen access, keystrokes), but Windows is the bigger enterprise install base.
+
+**Category:** Long-running agent (Computer-use agent)  
+**Type:** Commercial (SaaS)  
+**Cost:** ChatGPT Plus ($20/mo) or Business Standard; 60 min/week free trial through Jan 2, 2027
+
+---
+
+## Claude Opus 5.6 & Sonnet 5.6: thinking always on, flat pricing
+
+Anthropic released both December 21. Opus adds visual/spatial. Sonnet gets "thinking always on" — no more toggling. Both inside Claude Duet. New multi-agent Constitution. Claude 3D Builds debuted. Flat API pricing: Sonnet $2/$10 per M, Opus $15/$75. Sonnet 5.6 roughly halves token bills for coding vs Opus. "Thinking always on" is a meaningful UX change. Flat pricing while adding capabilities is rare. The multi-agent Constitution suggests they're prepping for agent-to-agent delegation.
+
+**Category:** Other (Foundation model update)  
+**Type:** Commercial (SaaS)  
+**Cost:** Sonnet $2/M in, $10/M out; Opus $15/M in, $75/M out
+
+---
+
+## Google Antigravity mobile app: mission control for cloud agents
+
+Native Android/iOS apps dropped December 21. Remote mission control for Antigravity coding agents running in Google's cloud. Start, pause, review, direct from phone. Agents persist when app closed or offline. Free cloud agents for developers. iPadOS too. Genuine workflow shift: start a refactor at your desk, commute, review the PR from your phone. Google giving away free cloud agents is aggressive vs GitHub/Copilot.
+
+**Category:** Long-running agent (Coding agent mobile control)  
+**Type:** Commercial (SaaS)  
+**Cost:** Free (part of Antigravity platform)
+
+---
+
+## Mistral Discovery: Bell Labs for open AI science
+
+Announced December 22. ~12 scientists, CERN partnership. "Ambition of Bell Labs, openness of CERN." Two missions: do ambitious research, and use AI to accelerate science. Direct response to Anthropic restricting AI research on future models. Erdős/RiemannBench benchmarks. Not a product — a strategic signal. Mistral positioning as the open science alternative to closed labs.
+
+**Category:** Other (AI for Science research initiative)  
+**Type:** Open source / Research  
+**Cost:** Research initiative (not commercial)
+
+---
+
+## Also notable: micro1 acquires OpenHands for $100M+
+
+Announced December 21. AI data firm buys the most popular open agent platform for its training data exhaust. OpenHands community gets free micro1 tokens. Warning shot: if you're building on open agent frameworks, the platform owner's incentives may not align with yours.
+
+---
+
+## What I'm seeing
+
+The infrastructure layer keeps thickening. NVIDIA proves 3B active params is enough for agentic coding. Railway Express solves the runtime sandbox properly. Arena API removes the multi-model tax. Ateve and TinyFish drive search-for-agents to commodity pricing. Taste Labs gives agents design taste. Solver shows vertical agents for regulated domains. Skydive brings computer-use to Windows. Google Antigravity makes cloud agents mobile. Anthropic keeps shipping model upgrades at flat pricing. Mistral doubles down on open science.
+
+The pattern holds: general agents get headlines, but the deployable stuff is vertical (Solver for FP&A), infrastructural (Railway, Arena, Ateve, TinyFish), modality-expanding (Skydive, Antigravity mobile), or efficiency-focused (Cascade-3). The transaction layer — who owns the orchestration, the runtime, the tool calls, the billing — is where the real differentiation lives.
+
+OpenHands acquisition is a warning. The most popular open agent platform got bought for its data exhaust.
