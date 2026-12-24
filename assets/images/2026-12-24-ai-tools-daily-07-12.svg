@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">AI Tools Daily — December 24, 2026</title>
+<desc id="desc">SpannerCG, review agents, browser logins, and remote agents</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity=".9"/><stop offset="1" stop-color="#a371f7" stop-opacity=".15"/></linearGradient></defs>
+<rect width="1200" height="630" fill="#0d1117"/>
+<circle cx="1010" cy="100" r="210" fill="url(#g)" opacity=".28"/>
+<path d="M80 470H1120M80 500H760" stroke="#30363d" stroke-width="2"/>
+<rect x="80" y="110" width="12" height="300" rx="6" fill="#58a6ff"/>
+<text x="125" y="180" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26">AI TOOLS DAILY</text>
+<text x="125" y="270" fill="#fff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="52" font-weight="700">Agents get better plumbing</text>
+<text x="125" y="335" fill="#fff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="52" font-weight="700">and more access.</text>
+<text x="125" y="405" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25">SpannerCG · code review · browser logins · remote sessions</text>
+<text x="125" y="555" fill="#f78166" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24">DECEMBER 24, 2026</text>
+</svg>

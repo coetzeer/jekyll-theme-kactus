@@ -1,0 +1,26 @@
+---
+layout: post
+title: "AI Tools Daily — December 24, 2026"
+date: 2026-12-24 07:12:00 +0100
+description: "SpannerCG, OpenAI's prebuilt review agents, Claude's saved browser logins, and Google's cloud agents."
+categories: [ai, tools]
+tags: [AI, agents, coding, browser automation]
+image: /jekyll-theme-kactus/assets/images/2026-12-24-ai-tools-daily-07-12.svg
+---
+
+<img src="/jekyll-theme-kactus/assets/images/2026-12-24-ai-tools-daily-07-12.svg" alt="AI Tools Daily — December 24, 2026">
+
+Google's SpannerCG is aimed at a boring but expensive part of coding agents: finding the code they need. It builds a graph of symbols, call paths, and dependencies, then exposes that graph through MCP. Google says its internal tests cut token use by up to half and tool calls by 65%. Those are Google's numbers, not an independent benchmark, and the software still needs a Cloud Spanner instance. Still, this is the kind of plumbing agent systems actually need.
+
+OpenAI added three prebuilt templates to the Agents API beta: one for failed GitHub Actions runs, one for pull request regressions, and one for security review. The code review agent follows a changed value through callers and tests instead of just commenting on the diff. It is not a finished CI service. It is a useful starting point for teams willing to wire it into their own workflow, with API and tool charges along the way.
+
+Anthropic's browser agents got a more consequential feature. Claude can now use a saved website login in later browser tasks, in beta for eligible US plans. That removes one of the practical barriers to browser automation. It also means credential handling stops being a footnote. An agent that can browse is one thing; an agent that can sign in as you is another.
+
+Google is also making Antigravity Remote Agents available to personal accounts, including the free tier. Sessions run in Google's cloud and keep going when the laptop sleeps. The paid tiers add more automation, but the basic change is simple: a solo developer can start a task, close the lid, and come back to it later.
+
+## Links
+
+- [SpannerCG on Google Cloud](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner)
+- [OpenAI prebuilt agents](https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review)
+- [Claude saved logins](https://claude.com/changelog/saved-logins-for-browser-tasks)
+- [Antigravity Remote Agents](https://antigravity.google/docs/remote-agents/)
